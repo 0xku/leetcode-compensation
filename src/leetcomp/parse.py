@@ -5,12 +5,17 @@ Post -> LLM -> XML -> JSON -> PARSED_FILE (data/parsed_posts.jsonl)
 
 import json
 import os
+import re
 import shutil
 import xml.etree.ElementTree as ET
 
 from leetcomp import PARSED_FILE, PARSED_TEMP_FILE
 from leetcomp.utils import get_llm_output, get_provider_info
 from leetcomp.prompts import COMPENSATION_PARSING_PROMPT
+
+
+# an ampersand that doesn't start an xml entity, e.g. "R&D" or "Chase & Co."
+BARE_AMPERSAND = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)")
 
 
 def parse_compensation_post(content: str) -> str | None:
@@ -54,7 +59,8 @@ def _parse_xml_block(xml_content: str) -> list[dict]:
                 else:
                     break
 
-            xml_str = "\n".join(xml_lines)
+            # llms don't always escape "&", which would otherwise drop the whole offer
+            xml_str = BARE_AMPERSAND.sub("&amp;", "\n".join(xml_lines))
             root = ET.fromstring(f"<offer>{xml_str}</offer>")
 
             offer_dict = {}
