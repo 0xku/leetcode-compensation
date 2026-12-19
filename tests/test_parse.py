@@ -235,6 +235,49 @@ def test_parse_xml_block_multiple_blocks_in_one_string():
     assert result[1]["company"] == "Company2"
 
 
+def test_parse_xml_block_keeps_offer_with_unescaped_ampersand():
+    """Test that a bare & in a value does not drop the whole offer"""
+    xml_content = """<compensation-post>true</compensation-post>
+<company>JP Morgan Chase & Co.</company>
+<company-normalized>jp morgan chase & co.</company-normalized>
+<role>R&D Engineer</role>
+<base>30</base>"""
+
+    result = _parse_xml_block(xml_content)
+
+    assert len(result) == 1
+    assert result[0]["company"] == "JP Morgan Chase & Co."
+    assert result[0]["company-normalized"] == "jp morgan chase & co."
+    assert result[0]["role"] == "R&D Engineer"
+    assert result[0]["base"] == 30
+
+
+def test_parse_xml_block_keeps_escaped_entities():
+    """Test that already escaped entities are not escaped twice"""
+    xml_content = """<compensation-post>true</compensation-post>
+<company>AT&amp;T</company>
+<role>SDE &lt;2&gt; &#38; &#x26; lead</role>"""
+
+    result = _parse_xml_block(xml_content)
+
+    assert len(result) == 1
+    assert result[0]["company"] == "AT&T"
+    assert result[0]["role"] == "SDE <2> & & lead"
+
+
+def test_parse_xml_block_leaves_cdata_ampersand_alone():
+    """Test that an & inside cdata is not escaped, since cdata is not decoded"""
+    xml_content = """<compensation-post>true</compensation-post>
+<company><![CDATA[AT&T]]></company>
+<role>R&D <![CDATA[Engineer & Lead]]></role>"""
+
+    result = _parse_xml_block(xml_content)
+
+    assert len(result) == 1
+    assert result[0]["company"] == "AT&T"
+    assert result[0]["role"] == "R&D Engineer & Lead"
+
+
 def test_should_parse_post_more_upvotes_than_downvotes():
     """Test that posts with more upvotes than downvotes are parsed"""
     post = {"upvotes": 10, "downvotes": 2}
