@@ -14,8 +14,17 @@ from leetcomp.utils import get_llm_output, get_provider_info
 from leetcomp.prompts import COMPENSATION_PARSING_PROMPT
 
 
-# an ampersand that doesn't start an xml entity, e.g. "R&D" or "Chase & Co."
-BARE_AMPERSAND = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)")
+# an ampersand that doesn't start an xml entity, e.g. "R&D" or "Chase & Co.".
+# cdata sections are matched first so they are left as they are: entities are
+# not decoded inside cdata, so escaping there would leave a literal "&amp;".
+BARE_AMPERSAND = re.compile(
+    r"(<!\[CDATA\[.*?\]\]>)|&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)",
+    re.DOTALL,
+)
+
+
+def _escape_bare_ampersands(xml_str: str) -> str:
+    return BARE_AMPERSAND.sub(lambda m: m.group(1) or "&amp;", xml_str)
 
 
 def parse_compensation_post(content: str) -> str | None:
@@ -60,7 +69,7 @@ def _parse_xml_block(xml_content: str) -> list[dict]:
                     break
 
             # llms don't always escape "&", which would otherwise drop the whole offer
-            xml_str = BARE_AMPERSAND.sub("&amp;", "\n".join(xml_lines))
+            xml_str = _escape_bare_ampersands("\n".join(xml_lines))
             root = ET.fromstring(f"<offer>{xml_str}</offer>")
 
             offer_dict = {}
