@@ -1,5 +1,95 @@
 [
   {
+    "id": 8665790,
+    "date": "2026-12-28T17:05:27.552334+00:00",
+    "location": "",
+    "company": "Google",
+    "role": "SSE",
+    "yoe": 5,
+    "base": 41,
+    "total": 75
+  },
+  {
+    "id": 8663655,
+    "date": "2026-12-27T09:48:23.910851+00:00",
+    "location": "",
+    "company": "Zluri",
+    "role": "SSE",
+    "yoe": 5,
+    "base": null,
+    "total": 34
+  },
+  {
+    "id": 8662138,
+    "date": "2026-12-26T10:01:05.663996+00:00",
+    "location": "Noida",
+    "company": "Adobe",
+    "role": "Computer Scientist 1",
+    "yoe": 3.5,
+    "base": 35,
+    "total": 60
+  },
+  {
+    "id": 8659775,
+    "date": "2026-12-24T09:29:49.112620+00:00",
+    "location": "",
+    "company": "Kotak",
+    "role": "SDE 2",
+    "yoe": 4,
+    "base": 38,
+    "total": 45.8
+  },
+  {
+    "id": 8659426,
+    "date": "2026-12-24T04:38:31.521759+00:00",
+    "location": "Bengaluru",
+    "company": "Cisco",
+    "role": "Cloud Engineer",
+    "yoe": 0.4,
+    "base": 16,
+    "total": 19.26
+  },
+  {
+    "id": 8657529,
+    "date": "2026-12-22T14:26:33.393583+00:00",
+    "location": "",
+    "company": "Airbnb",
+    "role": "G8",
+    "yoe": null,
+    "base": 44,
+    "total": 94
+  },
+  {
+    "id": 8655943,
+    "date": "2026-12-21T09:42:30.803223+00:00",
+    "location": "Bengaluru",
+    "company": "Oracle",
+    "role": "SSE",
+    "yoe": null,
+    "base": 45,
+    "total": 66.7574
+  },
+  {
+    "id": 8655943,
+    "date": "2026-12-21T09:42:30.803223+00:00",
+    "location": "Noida",
+    "company": "Paytm",
+    "role": "Tech Lead",
+    "yoe": null,
+    "base": 55,
+    "total": 60.3333
+  },
+  {
+    "id": 8655695,
+    "date": "2026-12-21T06:20:59.663634+00:00",
+    "location": "",
+    "company": "Unnamed Company",
+    "role": "SDE",
+    "yoe": null,
+    "base": 15.5,
+    "total": 17.05
+  },
+  {
     "id": 8653334,
     "date": "2026-12-19T08:14:59.754092+00:00",
     "location": "",
@@ -333,7 +423,7 @@
     "id": 8632733,
     "date": "2026-12-03T05:41:02.381321+00:00",
     "location": "Bengaluru",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "N/A",
     "yoe": 4.4,
     "base": null,
@@ -632,7 +722,7 @@
   {
     "id": 8609682,
     "date": "2026-11-11T20:37:50.585577+00:00",
-    "location": "Bangalore",
+    "location": "Bengaluru",
     "company": "Qualcomm",
     "role": "Senior Lead Engineer",
     "yoe": 8,
@@ -705,7 +795,7 @@
     "location": "Bengaluru",
     "company": "Deloitte",
     "role": "N/A",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 15.5,
     "total": null
   },
@@ -715,7 +805,7 @@
     "location": "Bengaluru",
     "company": "Motorola Solutions",
     "role": "SDE",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 17,
     "total": 18.7
   },
@@ -725,7 +815,7 @@
     "location": "",
     "company": "Lowe's",
     "role": "N/A",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 19,
     "total": null
   },
@@ -735,7 +825,7 @@
     "location": "Remote",
     "company": "Nagarro",
     "role": "N/A",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 22,
     "total": 23.5
   },
@@ -1523,7 +1613,7 @@
     "id": 8550456,
     "date": "2026-10-01T14:02:24.176717+00:00",
     "location": "Bengaluru",
-    "company": "Airline GCC",
+    "company": "MNC",
     "role": "Senior AI Engineer",
     "yoe": 4,
     "base": 31,
@@ -1553,7 +1643,7 @@
     "id": 8548549,
     "date": "2026-09-30T12:06:00.163370+00:00",
     "location": "",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 3.2,
     "base": 34.2,
@@ -1702,7 +1792,7 @@
   {
     "id": 8537309,
     "date": "2026-09-24T05:54:21.118140+00:00",
-    "location": "Bangalore",
+    "location": "Bengaluru",
     "company": "Nielsen",
     "role": "N/A",
     "yoe": 3.5,
@@ -1733,7 +1823,7 @@
     "id": 8537281,
     "date": "2026-09-24T05:38:15.785799+00:00",
     "location": "",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "N/A",
     "yoe": null,
     "base": null,
@@ -1893,7 +1983,7 @@
     "id": 8528560,
     "date": "2026-09-18T20:13:08.414744+00:00",
     "location": "",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 3.3,
     "base": 31.5,
@@ -2313,7 +2403,7 @@
     "id": 8506180,
     "date": "2026-09-06T17:42:11.640595+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "T2",
     "yoe": 3.2,
     "base": 27.9,
@@ -2367,7 +2457,7 @@
     "role": "SDE 1",
     "yoe": 0,
     "base": 12,
-    "total": 28.4
+    "total": 17
   },
   {
     "id": 8503496,
@@ -2490,16 +2580,6 @@
     "total": 63
   },
   {
-    "id": 8498766,
-    "date": "2026-09-03T05:10:46.161151+00:00",
-    "location": "Hyderabad",
-    "company": "Amazon",
-    "role": "SDE 2",
-    "yoe": 3.4,
-    "base": 43,
-    "total": 64
-  },
-  {
     "id": 8498360,
     "date": "2026-09-02T23:12:21.193019+00:00",
     "location": "",
@@ -2527,7 +2607,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 18.0,
-    "total": 30.07
+    "total": 22.97
   },
   {
     "id": 8493810,
@@ -3040,16 +3120,6 @@
     "total": 48.5
   },
   {
-    "id": 8458374,
-    "date": "2026-08-13T09:15:20.839000+00:00",
-    "location": "Gurugram",
-    "company": "PayPay",
-    "role": "SDE 2",
-    "yoe": 5,
-    "base": 49,
-    "total": 55
-  },
-  {
     "id": 8458225,
     "date": "2026-08-13T07:17:58.929211+00:00",
     "location": "Hyderabad",
@@ -3327,7 +3397,7 @@
     "role": "Program Associate",
     "yoe": 0,
     "base": 16,
-    "total": 27
+    "total": 23
   },
   {
     "id": 8426788,
@@ -3528,16 +3598,6 @@
     "yoe": 9,
     "base": 37,
     "total": 56.65
-  },
-  {
-    "id": 8403766,
-    "date": "2026-07-17T18:43:00.135626+00:00",
-    "location": "Bengaluru",
-    "company": "Booking Holdings",
-    "role": "SDE 1",
-    "yoe": 4,
-    "base": 38,
-    "total": 41.8
   },
   {
     "id": 8403054,
@@ -3757,7 +3817,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 18,
-    "total": 38.2
+    "total": 28.7
   },
   {
     "id": 8388177,
@@ -3925,7 +3985,7 @@
     "location": "Bengaluru",
     "company": "CoinDCX",
     "role": "SDE 1",
-    "yoe": 1.1,
+    "yoe": 1.8,
     "base": 22,
     "total": 24
   },
@@ -3943,7 +4003,7 @@
     "id": 8370133,
     "date": "2026-07-01T16:43:20.990328+00:00",
     "location": "Bengaluru",
-    "company": "IDFC",
+    "company": "IDFC First Bank",
     "role": "SSE",
     "yoe": 5,
     "base": 40,
@@ -4285,7 +4345,7 @@
     "location": "Pune",
     "company": "Teradata",
     "role": "Senior AI Engineer",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 39,
     "total": 44.54
   },
@@ -4460,26 +4520,6 @@
     "total": 15
   },
   {
-    "id": 8333472,
-    "date": "2026-06-14T11:36:14.852756+00:00",
-    "location": "",
-    "company": "IBM",
-    "role": "SDE 1",
-    "yoe": 0,
-    "base": 4.75,
-    "total": 4.75
-  },
-  {
-    "id": 8333472,
-    "date": "2026-06-14T11:36:14.852756+00:00",
-    "location": "",
-    "company": "TCS",
-    "role": "SDE",
-    "yoe": 0,
-    "base": 7.09,
-    "total": 7.09
-  },
-  {
     "id": 8331559,
     "date": "2026-06-13T11:46:23.960959+00:00",
     "location": "Gurugram",
@@ -4530,6 +4570,26 @@
     "total": 60.0
   },
   {
+    "id": 8329239,
+    "date": "2026-06-12T07:12:39.426915+00:00",
+    "location": "",
+    "company": "Airbyte",
+    "role": "SDE 2",
+    "yoe": 3,
+    "base": 38,
+    "total": 54
+  },
+  {
+    "id": 8327454,
+    "date": "2026-06-11T08:24:48.006060+00:00",
+    "location": "",
+    "company": "Startup",
+    "role": "N/A",
+    "yoe": 2.5,
+    "base": 28,
+    "total": null
+  },
+  {
     "id": 8325755,
     "date": "2026-06-10T10:49:39.105366+00:00",
     "location": "",
@@ -4548,26 +4608,6 @@
     "yoe": 2.8,
     "base": 13.6,
     "total": 16
-  },
-  {
-    "id": 8324057,
-    "date": "2026-06-09T14:15:44.212078+00:00",
-    "location": "",
-    "company": "IBM",
-    "role": "SDE 1",
-    "yoe": 0.0,
-    "base": null,
-    "total": 4.75
-  },
-  {
-    "id": 8324057,
-    "date": "2026-06-09T14:15:44.212078+00:00",
-    "location": "",
-    "company": "TCS",
-    "role": "SDE",
-    "yoe": 0.0,
-    "base": null,
-    "total": 7.09
   },
   {
     "id": 8323366,
@@ -4870,6 +4910,16 @@
     "total": 41.5
   },
   {
+    "id": 8307856,
+    "date": "2026-06-02T05:12:00.377026+00:00",
+    "location": "",
+    "company": "MNC",
+    "role": "Principal Engineer",
+    "yoe": null,
+    "base": 71,
+    "total": 81
+  },
+  {
     "id": 8305858,
     "date": "2026-06-01T06:40:14.880560+00:00",
     "location": "Hyderabad",
@@ -5093,7 +5143,7 @@
     "id": 8295797,
     "date": "2026-05-26T20:38:54.493022+00:00",
     "location": "",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "Developer",
     "yoe": 4.4,
     "base": 22.5,
@@ -5176,7 +5226,7 @@
     "company": "Searce",
     "role": "ML Engineer",
     "yoe": 0,
-    "base": 2.8,
+    "base": 7.63,
     "total": 13.0
   },
   {
@@ -5535,7 +5585,7 @@
     "location": "Bengaluru",
     "company": "Arm",
     "role": "Engineer Grade 3",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 30.0,
     "total": 43.0
   },
@@ -5563,7 +5613,7 @@
     "id": 8124896,
     "date": "2026-05-01T15:55:11.930503+00:00",
     "location": "",
-    "company": "CWAN",
+    "company": "Clearwater Analytics",
     "role": "SDE 2",
     "yoe": 3.9,
     "base": 23.0,
@@ -5593,7 +5643,7 @@
     "id": 8124896,
     "date": "2026-05-01T15:55:11.930503+00:00",
     "location": "",
-    "company": "Airtel Payments Bank",
+    "company": "Airtel",
     "role": "SSE",
     "yoe": 3.9,
     "base": 24.0,
@@ -5703,7 +5753,7 @@
     "id": 8102817,
     "date": "2026-04-27T09:35:56.811358+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE 2",
     "yoe": 3.0,
     "base": null,
@@ -5723,7 +5773,7 @@
     "id": 8098504,
     "date": "2026-04-26T06:10:50.017895+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "Consultant",
     "yoe": 4.8,
     "base": 18.9,
@@ -5763,7 +5813,7 @@
     "id": 8089392,
     "date": "2026-04-24T06:32:25.542013+00:00",
     "location": "",
-    "company": "LAM Research",
+    "company": "Lam Research",
     "role": "N/A",
     "yoe": 7.0,
     "base": 34.0,
@@ -5773,7 +5823,7 @@
     "id": 8088654,
     "date": "2026-04-24T05:58:45.577683+00:00",
     "location": "Bengaluru",
-    "company": "Veeam Software",
+    "company": "Veeam",
     "role": "SSE",
     "yoe": 5.8,
     "base": 42.27,
@@ -5823,7 +5873,7 @@
     "id": 8050319,
     "date": "2026-04-22T11:23:12.215099+00:00",
     "location": "",
-    "company": "HashedIn by Deloitte",
+    "company": "HashedIn",
     "role": "SDE 2",
     "yoe": 2.0,
     "base": 8.5,
@@ -5853,7 +5903,7 @@
     "id": 8023770,
     "date": "2026-04-21T06:43:20.660636+00:00",
     "location": "Mumbai",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 2.5,
     "base": 25.2,
@@ -5947,7 +5997,7 @@
     "role": "SSE",
     "yoe": 3.0,
     "base": 26.2,
-    "total": 40.0
+    "total": 35
   },
   {
     "id": 7980642,
@@ -6315,7 +6365,7 @@
     "location": "Bengaluru",
     "company": "Freshworks",
     "role": "Senior Data Scientist",
-    "yoe": 4.1,
+    "yoe": 4.8,
     "base": 43.0,
     "total": 45.15
   },
@@ -6323,9 +6373,9 @@
     "id": 7807136,
     "date": "2026-04-07T08:16:44.764919+00:00",
     "location": "Kolkata",
-    "company": "EY GDS",
+    "company": "EY",
     "role": "Senior Data Scientist",
-    "yoe": 4.1,
+    "yoe": 4.8,
     "base": 40.0,
     "total": 45.0
   },
@@ -6335,7 +6385,7 @@
     "location": "Hyderabad",
     "company": "Syneos Health",
     "role": "Senior Data Scientist",
-    "yoe": 4.1,
+    "yoe": 4.8,
     "base": 38.7,
     "total": 40.0
   },
@@ -6740,6 +6790,16 @@
     "total": 74.8
   },
   {
+    "id": 7699885,
+    "date": "2026-03-26T20:43:53.921496+00:00",
+    "location": "",
+    "company": "Visa",
+    "role": "SDE",
+    "yoe": null,
+    "base": 20,
+    "total": null
+  },
+  {
     "id": 7698150,
     "date": "2026-03-26T13:54:18.440266+00:00",
     "location": "Hyderabad",
@@ -6807,7 +6867,7 @@
     "role": "SDE 2",
     "yoe": 4.7,
     "base": 47.5,
-    "total": 52
+    "total": 69
   },
   {
     "id": 7692439,
@@ -7352,7 +7412,7 @@
   {
     "id": 7643854,
     "date": "2026-03-12T16:10:14.980903+00:00",
-    "location": "Bangalore",
+    "location": "Bengaluru",
     "company": "Startup",
     "role": "SSE",
     "yoe": 4.8,
@@ -7373,7 +7433,7 @@
     "id": 7639426,
     "date": "2026-03-10T17:24:55.061629+00:00",
     "location": "Gurugram",
-    "company": "WIO Bank (StatusNeo)",
+    "company": "Wio Bank",
     "role": "SSE",
     "yoe": 6.5,
     "base": 60.0,
@@ -7490,23 +7550,13 @@
     "total": null
   },
   {
-    "id": 7621273,
-    "date": "2026-03-03T04:02:39.946764+00:00",
-    "location": "",
-    "company": "Apple",
-    "role": "N/A",
-    "yoe": 5.5,
-    "base": 40.0,
-    "total": null
-  },
-  {
     "id": 7620403,
     "date": "2026-03-02T16:27:38.544166+00:00",
     "location": "Hyderabad",
     "company": "Goldman Sachs",
     "role": "SDE 1",
     "yoe": 2.8,
-    "base": 10.52,
+    "base": 23,
     "total": 29.85
   },
   {
@@ -7526,7 +7576,7 @@
     "company": "Setu",
     "role": "SDE",
     "yoe": 3.0,
-    "base": 12.0,
+    "base": 20,
     "total": 21.0
   },
   {
@@ -7585,7 +7635,7 @@
     "location": "",
     "company": "MNC",
     "role": "SDE 2",
-    "yoe": 4.1,
+    "yoe": 4.8,
     "base": null,
     "total": 22.0
   },
@@ -7603,7 +7653,7 @@
     "id": 7615992,
     "date": "2026-02-28T23:08:32.770765+00:00",
     "location": "",
-    "company": "Pbc",
+    "company": "MNC",
     "role": "SDE 2",
     "yoe": 4.5,
     "base": null,
@@ -7632,7 +7682,7 @@
   {
     "id": 7614226,
     "date": "2026-02-28T06:14:43.667580+00:00",
-    "location": "Hyderabad (Open To Bangalore)",
+    "location": "Hyderabad",
     "company": "JPMorgan Chase",
     "role": "SDE 2",
     "yoe": 4.0,
@@ -7647,7 +7697,7 @@
     "role": "SDE 2",
     "yoe": 3.7,
     "base": 31.0,
-    "total": 43.0
+    "total": 58
   },
   {
     "id": 7610351,
@@ -7702,7 +7752,7 @@
   {
     "id": 7605632,
     "date": "2026-02-24T14:18:21.014102+00:00",
-    "location": "Bangalore (5 Days Wfo)",
+    "location": "Bengaluru",
     "company": "Acko",
     "role": "SDE 2",
     "yoe": 3.0,
@@ -7740,6 +7790,16 @@
     "total": 58.0
   },
   {
+    "id": 7602659,
+    "date": "2026-02-23T13:30:33.679646+00:00",
+    "location": "",
+    "company": "Microsoft",
+    "role": "SDE 2",
+    "yoe": 3.5,
+    "base": 32.0,
+    "total": 47.6
+  },
+  {
     "id": 7602271,
     "date": "2026-02-23T10:27:47.884357+00:00",
     "location": "",
@@ -7758,6 +7818,16 @@
     "yoe": 2.7,
     "base": 26.0,
     "total": 32.1
+  },
+  {
+    "id": 7600305,
+    "date": "2026-02-22T16:12:00.908843+00:00",
+    "location": "",
+    "company": "Salesforce",
+    "role": "SMTS",
+    "yoe": 7.5,
+    "base": 49,
+    "total": 71
   },
   {
     "id": 7599790,
@@ -7886,7 +7956,7 @@
     "company": "JPMorgan Chase",
     "role": "SDE 2",
     "yoe": 3.8,
-    "base": 13.6,
+    "base": 30,
     "total": null
   },
   {
@@ -7912,12 +7982,12 @@
   {
     "id": 7587155,
     "date": "2026-02-17T18:19:19.710275+00:00",
-    "location": "Chennai, India",
+    "location": "Chennai",
     "company": "Amazon",
     "role": "SDE 1",
     "yoe": 1.5,
-    "base": 19.0,
-    "total": null
+    "base": 19.74,
+    "total": 27.24
   },
   {
     "id": 7586292,
@@ -7977,7 +8047,7 @@
     "role": "Senior Android Engineer",
     "yoe": 6.5,
     "base": 43,
-    "total": 89
+    "total": 53
   },
   {
     "id": 7582165,
@@ -8083,7 +8153,7 @@
     "id": 7575606,
     "date": "2026-02-13T07:00:24.781840+00:00",
     "location": "",
-    "company": "Enphase",
+    "company": "Enphase Energy",
     "role": "N/A",
     "yoe": 11,
     "base": 46,
@@ -8157,7 +8227,7 @@
     "role": "SDE 3",
     "yoe": 2.5,
     "base": 29.34,
-    "total": 46.94
+    "total": 40.6
   },
   {
     "id": 7572525,
@@ -8327,7 +8397,7 @@
     "role": "MTS",
     "yoe": 3,
     "base": 33,
-    "total": 84.84
+    "total": 48.06
   },
   {
     "id": 7558469,
@@ -8337,7 +8407,7 @@
     "role": "SDE 2",
     "yoe": 3,
     "base": 35,
-    "total": 59.2
+    "total": 40.6
   },
   {
     "id": 7557715,
@@ -8590,6 +8660,16 @@
     "total": 45
   },
   {
+    "id": 7538123,
+    "date": "2026-01-31T03:47:16.681346+00:00",
+    "location": "Bengaluru",
+    "company": "NetApp",
+    "role": "SDE 1",
+    "yoe": 2,
+    "base": 27,
+    "total": 33.0
+  },
+  {
     "id": 7537147,
     "date": "2026-01-30T16:28:59.220107+00:00",
     "location": "",
@@ -8683,7 +8763,7 @@
     "id": 7529982,
     "date": "2026-01-27T18:19:27.795672+00:00",
     "location": "Bengaluru",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 3.5,
     "base": 31,
@@ -8867,7 +8947,7 @@
     "role": "SDE 1",
     "yoe": 0,
     "base": 16,
-    "total": 31
+    "total": 22
   },
   {
     "id": 7520006,
@@ -8940,6 +9020,16 @@
     "total": 35.8
   },
   {
+    "id": 7514690,
+    "date": "2026-01-22T08:40:44.303307+00:00",
+    "location": "Bengaluru",
+    "company": "F5 Networks",
+    "role": "N/A",
+    "yoe": 5,
+    "base": 34,
+    "total": 46.5
+  },
+  {
     "id": 7513534,
     "date": "2026-01-21T18:54:36.836796+00:00",
     "location": "Bengaluru",
@@ -8958,6 +9048,36 @@
     "yoe": 3.5,
     "base": 28,
     "total": 49.25
+  },
+  {
+    "id": 7512817,
+    "date": "2026-01-21T14:32:33.117829+00:00",
+    "location": "Bengaluru",
+    "company": "Apna",
+    "role": "SSE",
+    "yoe": 4.2,
+    "base": 25,
+    "total": 35
+  },
+  {
+    "id": 7512319,
+    "date": "2026-01-21T10:44:49.727554+00:00",
+    "location": "",
+    "company": "Oracle",
+    "role": "SMTS",
+    "yoe": 5,
+    "base": 35.83,
+    "total": 44.7
+  },
+  {
+    "id": 7512319,
+    "date": "2026-01-21T10:44:49.727554+00:00",
+    "location": "",
+    "company": "Sprinklr",
+    "role": "SSE",
+    "yoe": 5,
+    "base": 42,
+    "total": null
   },
   {
     "id": 7511971,
@@ -8990,20 +9110,30 @@
     "total": 71.5
   },
   {
-    "id": 7509504,
-    "date": "2026-01-20T10:35:50.554608+00:00",
-    "location": "",
-    "company": "Freshworks",
-    "role": "SSE",
-    "yoe": 4.5,
-    "base": 26,
-    "total": 28.6
+    "id": 7509547,
+    "date": "2026-01-20T10:57:55.280260+00:00",
+    "location": "Hyderabad",
+    "company": "Microsoft",
+    "role": "SDE 2",
+    "yoe": 3.5,
+    "base": 43,
+    "total": 72
   },
   {
     "id": 7509230,
     "date": "2026-01-20T08:09:27.663078+00:00",
     "location": "",
-    "company": "BCG X",
+    "company": "BCG",
+    "role": "SDE",
+    "yoe": 2.5,
+    "base": 19,
+    "total": 22
+  },
+  {
+    "id": 7509230,
+    "date": "2026-01-20T08:09:27.663078+00:00",
+    "location": "",
+    "company": "BCG",
     "role": "SDE",
     "yoe": 2.5,
     "base": 19,
@@ -9040,36 +9170,6 @@
     "total": 65
   },
   {
-    "id": 7508639,
-    "date": "2026-01-20T03:41:31.256928+00:00",
-    "location": "",
-    "company": "Oracle",
-    "role": "SSE",
-    "yoe": 3.6,
-    "base": 28.45,
-    "total": 28.45
-  },
-  {
-    "id": 7509547,
-    "date": "2026-01-20T10:57:55.280260+00:00",
-    "location": "Hyderabad",
-    "company": "Microsoft",
-    "role": "SDE 2",
-    "yoe": 3.5,
-    "base": 43,
-    "total": 72
-  },
-  {
-    "id": 7509230,
-    "date": "2026-01-20T08:09:27.663078+00:00",
-    "location": "",
-    "company": "BCG",
-    "role": "SDE",
-    "yoe": 2.5,
-    "base": 19,
-    "total": 22
-  },
-  {
     "id": 7508760,
     "date": "2026-01-20T04:34:06.825502+00:00",
     "location": "Bengaluru",
@@ -9090,6 +9190,16 @@
     "total": 30
   },
   {
+    "id": 7508639,
+    "date": "2026-01-20T03:41:31.256928+00:00",
+    "location": "",
+    "company": "Oracle",
+    "role": "SSE",
+    "yoe": 3.6,
+    "base": 28.45,
+    "total": 28.45
+  },
+  {
     "id": 7507695,
     "date": "2026-01-19T16:57:33.261905+00:00",
     "location": "",
@@ -9108,6 +9218,26 @@
     "yoe": 4.5,
     "base": 26,
     "total": 28.6
+  },
+  {
+    "id": 7507178,
+    "date": "2026-01-19T13:29:25.274562+00:00",
+    "location": "",
+    "company": "Amazon",
+    "role": "SDE 1",
+    "yoe": 1.5,
+    "base": 19.17,
+    "total": 26
+  },
+  {
+    "id": 7507178,
+    "date": "2026-01-19T13:29:25.274562+00:00",
+    "location": "",
+    "company": "Graviton",
+    "role": "Quantitative Analyst",
+    "yoe": 1.5,
+    "base": 30,
+    "total": 40
   },
   {
     "id": 7506415,
@@ -9180,16 +9310,6 @@
     "total": 18
   },
   {
-    "id": 7504422,
-    "date": "2026-01-18T10:02:34.535009+00:00",
-    "location": "Kolkata",
-    "company": "Cognizant",
-    "role": "Associate",
-    "yoe": 4.7,
-    "base": 15.5,
-    "total": 16
-  },
-  {
     "id": 7504421,
     "date": "2026-01-18T10:02:29.220809+00:00",
     "location": "Kolkata",
@@ -9208,6 +9328,36 @@
     "yoe": 4.4,
     "base": 10,
     "total": 11
+  },
+  {
+    "id": 7502219,
+    "date": "2026-01-17T14:06:18.627418+00:00",
+    "location": "",
+    "company": "Morgan Stanley",
+    "role": "N/A",
+    "yoe": 6,
+    "base": 46.6,
+    "total": 53.2
+  },
+  {
+    "id": 7502219,
+    "date": "2026-01-17T14:06:18.627418+00:00",
+    "location": "",
+    "company": "Kotak",
+    "role": "SDE 2",
+    "yoe": 6,
+    "base": 50,
+    "total": 55
+  },
+  {
+    "id": 7502219,
+    "date": "2026-01-17T14:06:18.627418+00:00",
+    "location": "",
+    "company": "PayPal",
+    "role": "SSE",
+    "yoe": 6,
+    "base": 47,
+    "total": 63.7
   },
   {
     "id": 7501763,
@@ -9260,6 +9410,46 @@
     "total": 14
   },
   {
+    "id": 7499696,
+    "date": "2026-01-16T13:35:18.226143+00:00",
+    "location": "Hyderabad",
+    "company": "Microsoft",
+    "role": "SDE 2",
+    "yoe": 2.5,
+    "base": 21.4,
+    "total": 36.3
+  },
+  {
+    "id": 7499642,
+    "date": "2026-01-16T13:15:05.071856+00:00",
+    "location": "Bengaluru",
+    "company": "Oracle",
+    "role": "SSE",
+    "yoe": 4.5,
+    "base": 42.5,
+    "total": 75
+  },
+  {
+    "id": 7498555,
+    "date": "2026-01-16T04:57:03.964271+00:00",
+    "location": "",
+    "company": "DHL IT Services",
+    "role": "ML Engineer",
+    "yoe": 2.6,
+    "base": 12.8,
+    "total": 15
+  },
+  {
+    "id": 7497968,
+    "date": "2026-01-15T19:38:48.459997+00:00",
+    "location": "",
+    "company": "Kotak",
+    "role": "SDE 2",
+    "yoe": 3.7,
+    "base": 40,
+    "total": 51
+  },
+  {
     "id": 7496801,
     "date": "2026-01-15T12:30:08.668981+00:00",
     "location": "Bengaluru",
@@ -9268,6 +9458,16 @@
     "yoe": 4.5,
     "base": 45,
     "total": 88
+  },
+  {
+    "id": 7496550,
+    "date": "2026-01-15T10:45:30.486311+00:00",
+    "location": "",
+    "company": "Atlassian",
+    "role": "SDE 2",
+    "yoe": 6,
+    "base": 58,
+    "total": 100
   },
   {
     "id": 7496227,
@@ -9350,6 +9550,16 @@
     "total": 84.35
   },
   {
+    "id": 7493947,
+    "date": "2026-01-14T10:52:44.009797+00:00",
+    "location": "Hyderabad",
+    "company": "Microsoft",
+    "role": "SSE",
+    "yoe": 4.5,
+    "base": 43,
+    "total": 85
+  },
+  {
     "id": 7493330,
     "date": "2026-01-14T05:40:01.610645+00:00",
     "location": "Pune",
@@ -9367,7 +9577,7 @@
     "role": "SDE 3",
     "yoe": 4.8,
     "base": 58,
-    "total": 79.7
+    "total": 77.8
   },
   {
     "id": 7492404,
@@ -9487,7 +9697,7 @@
     "role": "SDE 1",
     "yoe": 0,
     "base": 16.5,
-    "total": 40.1
+    "total": 29.82
   },
   {
     "id": 7484206,
@@ -9627,7 +9837,7 @@
     "role": "SDE 2",
     "yoe": 3.2,
     "base": 35,
-    "total": 59.207
+    "total": 40.87
   },
   {
     "id": 7481440,
@@ -9767,7 +9977,7 @@
     "role": "SSE",
     "yoe": 4.5,
     "base": 58,
-    "total": 88
+    "total": 79.1
   },
   {
     "id": 7472342,
@@ -9800,6 +10010,16 @@
     "total": 32.5
   },
   {
+    "id": 7464845,
+    "date": "2026-01-04T09:40:47.723767+00:00",
+    "location": "Noida",
+    "company": "Samsung",
+    "role": "N/A",
+    "yoe": null,
+    "base": 18.6,
+    "total": 19.72
+  },
+  {
     "id": 7464674,
     "date": "2026-01-04T08:40:18.835398+00:00",
     "location": "",
@@ -9823,7 +10043,7 @@
     "id": 7461646,
     "date": "2026-01-03T09:43:59.011498+00:00",
     "location": "Hyderabad",
-    "company": "Mariott Tech Accelerator",
+    "company": "Marriott",
     "role": "SSE",
     "yoe": 4.5,
     "base": 45,
@@ -9853,7 +10073,7 @@
     "id": 7458714,
     "date": "2026-01-02T10:51:59.080415+00:00",
     "location": "Bengaluru",
-    "company": "Fis Global",
+    "company": "FIS",
     "role": "SDE",
     "yoe": 5,
     "base": 28,
@@ -9967,7 +10187,7 @@
     "role": "Consultant",
     "yoe": 2.6,
     "base": 20,
-    "total": 24.25
+    "total": 22
   },
   {
     "id": 7452144,
@@ -10088,6 +10308,16 @@
     "yoe": 4.8,
     "base": 37,
     "total": 40.712
+  },
+  {
+    "id": 7444638,
+    "date": "2025-12-28T04:41:25.312554+00:00",
+    "location": "Bengaluru",
+    "company": "JPMorgan Chase",
+    "role": "SDE 2",
+    "yoe": 3.3,
+    "base": 19.5,
+    "total": 19.5
   },
   {
     "id": 7443315,
@@ -10416,7 +10646,7 @@
     "company": "Salesforce",
     "role": "MTS 4",
     "yoe": 12,
-    "base": 76,
+    "base": null,
     "total": 110.0
   },
   {
@@ -10527,7 +10757,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 22,
-    "total": 57
+    "total": null
   },
   {
     "id": 7423991,
@@ -10567,7 +10797,7 @@
     "role": "SDE 2",
     "yoe": 6.4,
     "base": 33.3,
-    "total": 58.3
+    "total": 52.63
   },
   {
     "id": 7423207,
@@ -10616,8 +10846,8 @@
     "company": "26 Miles Capital",
     "role": "Data Scientist",
     "yoe": 0,
-    "base": 3.6,
-    "total": null
+    "base": 36,
+    "total": 76
   },
   {
     "id": 7422193,
@@ -10820,6 +11050,16 @@
     "total": 73
   },
   {
+    "id": 7408929,
+    "date": "2025-12-12T13:04:03.102982+00:00",
+    "location": "Hyderabad",
+    "company": "Novartis",
+    "role": "Data Engineer",
+    "yoe": 0,
+    "base": 13.87,
+    "total": 16
+  },
+  {
     "id": 7408637,
     "date": "2025-12-12T10:23:06.635973+00:00",
     "location": "Hyderabad",
@@ -10857,7 +11097,7 @@
     "role": "SDE 1",
     "yoe": 0.4,
     "base": 20.2,
-    "total": 65.7
+    "total": 37.5
   },
   {
     "id": 7406809,
@@ -10907,7 +11147,7 @@
     "role": "MTS",
     "yoe": 0,
     "base": 30,
-    "total": 67.0
+    "total": 42
   },
   {
     "id": 7404915,
@@ -11000,22 +11240,12 @@
     "total": 73
   },
   {
-    "id": 7402617,
-    "date": "2025-12-09T13:45:39.333171+00:00",
-    "location": "Bengaluru",
-    "company": "Amazon",
-    "role": "SDE 2",
-    "yoe": 3.8,
-    "base": 43,
-    "total": 60
-  },
-  {
     "id": 7402320,
     "date": "2025-12-09T11:06:39.739139+00:00",
     "location": "Bengaluru",
     "company": "Kutumb Crafto",
     "role": "N/A",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 30,
     "total": 30.0
   },
@@ -11243,7 +11473,7 @@
     "id": 7392080,
     "date": "2025-12-04T18:22:02.991265+00:00",
     "location": "Bengaluru",
-    "company": "Delta Airlines",
+    "company": "Delta Air Lines",
     "role": "SDE",
     "yoe": 3,
     "base": 22,
@@ -11257,7 +11487,7 @@
     "role": "SSE",
     "yoe": 3.5,
     "base": 42,
-    "total": 49
+    "total": 59.26
   },
   {
     "id": 7391392,
@@ -11586,8 +11816,8 @@
     "company": "Arctic Wolf",
     "role": "N/A",
     "yoe": 10.5,
-    "base": 103,
-    "total": 103.0
+    "base": null,
+    "total": 103
   },
   {
     "id": 7376293,
@@ -11760,6 +11990,16 @@
     "total": 31.66
   },
   {
+    "id": 7369515,
+    "date": "2025-11-23T13:47:00.029409+00:00",
+    "location": "Bengaluru",
+    "company": "RSA Security",
+    "role": "SDE",
+    "yoe": 2.4,
+    "base": 23,
+    "total": 30.6
+  },
+  {
     "id": 7369189,
     "date": "2025-11-23T11:14:33.755888+00:00",
     "location": "",
@@ -11867,7 +12107,7 @@
     "role": "SDE 3",
     "yoe": 6.5,
     "base": 34,
-    "total": 35.5
+    "total": null
   },
   {
     "id": 7362523,
@@ -12137,7 +12377,7 @@
     "role": "SDE 1",
     "yoe": 0,
     "base": 20.5,
-    "total": 40.07
+    "total": 30.35
   },
   {
     "id": 7351170,
@@ -12223,7 +12463,7 @@
     "id": 7348723,
     "date": "2025-11-14T16:50:02.778795+00:00",
     "location": "Delhi",
-    "company": "Tripjack",
+    "company": "TripJack",
     "role": "SDE 2",
     "yoe": 3.3,
     "base": 25,
@@ -12233,7 +12473,7 @@
     "id": 7348491,
     "date": "2025-11-14T14:45:24.520516+00:00",
     "location": "",
-    "company": "Servicechannel",
+    "company": "ServiceChannel",
     "role": "N/A",
     "yoe": null,
     "base": 13,
@@ -12433,7 +12673,7 @@
     "id": 7339649,
     "date": "2025-11-10T14:35:05.811364+00:00",
     "location": "Bengaluru",
-    "company": "Blueoptima",
+    "company": "BlueOptima",
     "role": "SSE",
     "yoe": 7,
     "base": 28,
@@ -12563,7 +12803,7 @@
     "id": 7331406,
     "date": "2025-11-06T18:55:26.129958+00:00",
     "location": "Mumbai",
-    "company": "Gep Worldwide",
+    "company": "GEP",
     "role": "SDE 1",
     "yoe": null,
     "base": 18,
@@ -12653,7 +12893,7 @@
     "id": 7326493,
     "date": "2025-11-04T14:56:56.372860+00:00",
     "location": "Bengaluru",
-    "company": "Jlr",
+    "company": "JLR",
     "role": "SDE 1",
     "yoe": null,
     "base": 21,
@@ -12667,7 +12907,7 @@
     "role": "SDE 2",
     "yoe": 7.5,
     "base": 42,
-    "total": 53.25
+    "total": 79.33
   },
   {
     "id": 7326421,
@@ -12677,7 +12917,7 @@
     "role": "Lead Engineer",
     "yoe": 7.5,
     "base": 60,
-    "total": 146
+    "total": 81.54
   },
   {
     "id": 7325290,
@@ -12703,7 +12943,7 @@
     "id": 7325030,
     "date": "2025-11-04T02:46:13.279439+00:00",
     "location": "",
-    "company": "Warner Bros",
+    "company": "Warner Bros. Discovery",
     "role": "SDE 1",
     "yoe": 2,
     "base": 15.6,
@@ -12810,6 +13050,16 @@
     "total": 104
   },
   {
+    "id": 7318891,
+    "date": "2025-11-01T16:06:37.493788+00:00",
+    "location": "Bengaluru",
+    "company": "Target",
+    "role": "SDE 2",
+    "yoe": 3.5,
+    "base": 25,
+    "total": 26.75
+  },
+  {
     "id": 7318657,
     "date": "2025-11-01T14:16:56.197112+00:00",
     "location": "Hyderabad",
@@ -12828,16 +13078,6 @@
     "yoe": 1.5,
     "base": 42,
     "total": 53
-  },
-  {
-    "id": 7317556,
-    "date": "2025-11-01T05:24:51.153952+00:00",
-    "location": "Bengaluru",
-    "company": "LinkedIn",
-    "role": "SDE",
-    "yoe": 2.7,
-    "base": 38,
-    "total": 62
   },
   {
     "id": 7317401,
@@ -12968,16 +13208,6 @@
     "yoe": 2.4,
     "base": 32,
     "total": 37
-  },
-  {
-    "id": 7312327,
-    "date": "2025-10-30T03:16:13.976719+00:00",
-    "location": "Bengaluru",
-    "company": "LinkedIn",
-    "role": "SDE",
-    "yoe": 2.7,
-    "base": 38,
-    "total": 62
   },
   {
     "id": 7311827,
@@ -13213,7 +13443,7 @@
     "id": 7297661,
     "date": "2025-10-24T15:28:11.363608+00:00",
     "location": "",
-    "company": "Qicap.Ai",
+    "company": "Qicap.ai",
     "role": "Data Scientist",
     "yoe": null,
     "base": 55,
@@ -13243,7 +13473,7 @@
     "id": 7297050,
     "date": "2025-10-24T10:18:02.207067+00:00",
     "location": "",
-    "company": "Jiostar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": null,
     "base": 33.63,
@@ -13303,11 +13533,11 @@
     "id": 7295628,
     "date": "2025-10-23T17:31:45.052272+00:00",
     "location": "Bengaluru",
-    "company": "Hotstar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 2.8,
-    "base": 42.06,
-    "total": 47.37
+    "base": 33.63,
+    "total": 37.37
   },
   {
     "id": 7295315,
@@ -13373,7 +13603,7 @@
     "id": 7293596,
     "date": "2025-10-22T21:54:50.187621+00:00",
     "location": "Bengaluru",
-    "company": "Emergents Lab",
+    "company": "Emergent Labs",
     "role": "SDE 1",
     "yoe": null,
     "base": 21,
@@ -13605,7 +13835,7 @@
     "location": "",
     "company": "Adobe",
     "role": "SSE",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 34,
     "total": 66
   },
@@ -13627,7 +13857,7 @@
     "role": "SDE 2",
     "yoe": 3,
     "base": 61,
-    "total": 68.5
+    "total": 72.5
   },
   {
     "id": 7284498,
@@ -13643,7 +13873,7 @@
     "id": 7283770,
     "date": "2025-10-18T11:01:27.209097+00:00",
     "location": "Hyderabad",
-    "company": "Microsoft L60",
+    "company": "Microsoft",
     "role": "SDE 1",
     "yoe": 2.2,
     "base": 22.4,
@@ -13903,7 +14133,7 @@
     "id": 7276579,
     "date": "2025-10-15T06:32:25.341138+00:00",
     "location": "",
-    "company": "Outsystems",
+    "company": "OutSystems",
     "role": "N/A",
     "yoe": 2.9,
     "base": 28.75,
@@ -13933,7 +14163,7 @@
     "id": 7274928,
     "date": "2025-10-14T14:27:01.021974+00:00",
     "location": "",
-    "company": "Jiothotstar / Jiostar / Hotstar",
+    "company": "JioHotstar",
     "role": "SDE 2",
     "yoe": 3,
     "base": 26.5,
@@ -13955,9 +14185,9 @@
     "location": "",
     "company": "T-Mobile",
     "role": "SDE",
-    "yoe": null,
-    "base": 20,
-    "total": 33.0
+    "yoe": 4.5,
+    "base": 29,
+    "total": 33
   },
   {
     "id": 7272892,
@@ -13973,7 +14203,7 @@
     "id": 7271845,
     "date": "2025-10-13T12:42:14.480335+00:00",
     "location": "Remote",
-    "company": "Other Organization",
+    "company": "Unnamed Company",
     "role": "SDE 3",
     "yoe": 4.5,
     "base": 47.1,
@@ -14073,7 +14303,7 @@
     "id": 7263574,
     "date": "2025-10-10T06:30:23.237993+00:00",
     "location": "Bengaluru",
-    "company": "Spotdraft",
+    "company": "SpotDraft",
     "role": "SDE 1",
     "yoe": null,
     "base": 28,
@@ -14117,7 +14347,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 29,
-    "total": 31
+    "total": null
   },
   {
     "id": 7261914,
@@ -14533,7 +14763,7 @@
     "id": 7240590,
     "date": "2025-10-01T18:56:59.255904+00:00",
     "location": "Mumbai",
-    "company": "Solarsquare",
+    "company": "SolarSquare",
     "role": "N/A",
     "yoe": 4.3,
     "base": 35,
@@ -14543,7 +14773,7 @@
     "id": 7240581,
     "date": "2025-10-01T18:53:19.083024+00:00",
     "location": "",
-    "company": "Goldman",
+    "company": "Goldman Sachs",
     "role": "Associate",
     "yoe": 3,
     "base": 34,
@@ -14593,11 +14823,21 @@
     "id": 7238448,
     "date": "2025-10-01T06:13:36.441535+00:00",
     "location": "Bengaluru",
-    "company": "JioHotStar",
+    "company": "JioHotstar",
     "role": "N/A",
     "yoe": null,
     "base": 18,
     "total": 28
+  },
+  {
+    "id": 7237144,
+    "date": "2025-09-30T17:37:46.607245+00:00",
+    "location": "Noida",
+    "company": "Samsung",
+    "role": "SDE",
+    "yoe": 0,
+    "base": 13.67,
+    "total": 18.5
   },
   {
     "id": 7236727,
@@ -14633,7 +14873,7 @@
     "id": 7236354,
     "date": "2025-09-30T12:20:06.804083+00:00",
     "location": "",
-    "company": "Mathco",
+    "company": "MathCo",
     "role": "SDE 1",
     "yoe": 0,
     "base": 19,
@@ -14643,7 +14883,7 @@
     "id": 7235613,
     "date": "2025-09-30T07:01:26.542560+00:00",
     "location": "",
-    "company": "Salesforce Lmts",
+    "company": "Salesforce",
     "role": "MTS 4",
     "yoe": 7.5,
     "base": 64,
@@ -14657,7 +14897,7 @@
     "role": "SDE 1",
     "yoe": 3,
     "base": 18,
-    "total": 22.5
+    "total": 25.77
   },
   {
     "id": 7230804,
@@ -14693,7 +14933,7 @@
     "id": 7227998,
     "date": "2025-09-27T11:26:39.476997+00:00",
     "location": "",
-    "company": "Dpworld",
+    "company": "DP World",
     "role": "SDE",
     "yoe": 2,
     "base": 30,
@@ -14723,7 +14963,7 @@
     "id": 7227382,
     "date": "2025-09-27T06:40:45.562111+00:00",
     "location": "Bengaluru",
-    "company": "Inflection.Io",
+    "company": "Inflection.io",
     "role": "SDE 2",
     "yoe": null,
     "base": 24,
@@ -14937,7 +15177,7 @@
     "role": "SSE",
     "yoe": 4.2,
     "base": 21,
-    "total": 23
+    "total": null
   },
   {
     "id": 7217844,
@@ -14968,6 +15208,16 @@
     "yoe": 0,
     "base": 25.8,
     "total": 53.3
+  },
+  {
+    "id": 7215461,
+    "date": "2025-09-23T02:14:31.654153+00:00",
+    "location": "Bengaluru",
+    "company": "IBM",
+    "role": "N/A",
+    "yoe": 3,
+    "base": 20,
+    "total": 26
   },
   {
     "id": 7208976,
@@ -15013,7 +15263,7 @@
     "id": 7205102,
     "date": "2025-09-19T09:32:37.326178+00:00",
     "location": "Bengaluru",
-    "company": "Nielsen Media",
+    "company": "Nielsen",
     "role": "MTS 2",
     "yoe": 4,
     "base": 22,
@@ -15123,7 +15373,7 @@
     "id": 7202316,
     "date": "2025-09-18T12:46:31.276871+00:00",
     "location": "Gurugram",
-    "company": "Make Mytrip",
+    "company": "MakeMyTrip",
     "role": "SSE",
     "yoe": 3,
     "base": 23,
@@ -15133,7 +15383,7 @@
     "id": 7202316,
     "date": "2025-09-18T12:46:31.276871+00:00",
     "location": "Bengaluru",
-    "company": "Pharmeasy",
+    "company": "PharmEasy",
     "role": "SSE",
     "yoe": 3,
     "base": 26,
@@ -15143,7 +15393,7 @@
     "id": 7202167,
     "date": "2025-09-18T11:24:54.875166+00:00",
     "location": "",
-    "company": "Bnpparibas",
+    "company": "BNP Paribas",
     "role": "SDE",
     "yoe": 7,
     "base": 30,
@@ -15173,7 +15423,7 @@
     "id": 7200945,
     "date": "2025-09-18T02:11:21.002649+00:00",
     "location": "Bengaluru",
-    "company": "N-Able",
+    "company": "N-able",
     "role": "SDE 2",
     "yoe": 4,
     "base": 21,
@@ -15183,7 +15433,7 @@
     "id": 7200945,
     "date": "2025-09-18T02:11:21.002649+00:00",
     "location": "Bengaluru",
-    "company": "Ge Healthcare",
+    "company": "GE HealthCare",
     "role": "SDE",
     "yoe": 4,
     "base": 18.75,
@@ -15293,7 +15543,7 @@
     "id": 7196240,
     "date": "2025-09-16T12:41:17.553640+00:00",
     "location": "Gurugram",
-    "company": "Airtel Payments Bank",
+    "company": "Airtel",
     "role": "N/A",
     "yoe": 2.5,
     "base": 22,
@@ -15303,7 +15553,7 @@
     "id": 7196240,
     "date": "2025-09-16T12:41:17.553640+00:00",
     "location": "Gurugram",
-    "company": "Balancehero",
+    "company": "BalanceHero",
     "role": "N/A",
     "yoe": 2.5,
     "base": 22,
@@ -15348,16 +15598,6 @@
     "yoe": 6,
     "base": 24,
     "total": 26
-  },
-  {
-    "id": 7189545,
-    "date": "2025-09-14T14:25:09.155025+00:00",
-    "location": "Bengaluru",
-    "company": "LinkedIn",
-    "role": "SDE",
-    "yoe": 2.7,
-    "base": 38,
-    "total": 62
   },
   {
     "id": 7188714,
@@ -15530,36 +15770,6 @@
     "total": 70.5
   },
   {
-    "id": 7181047,
-    "date": "2025-09-12T04:54:22.725512+00:00",
-    "location": "",
-    "company": "Atlassian",
-    "role": "SSE",
-    "yoe": 10,
-    "base": 68,
-    "total": null
-  },
-  {
-    "id": 7181047,
-    "date": "2025-09-12T04:54:22.725512+00:00",
-    "location": "",
-    "company": "Microsoft",
-    "role": "SSE",
-    "yoe": 10,
-    "base": 56,
-    "total": null
-  },
-  {
-    "id": 7181047,
-    "date": "2025-09-12T04:54:22.725512+00:00",
-    "location": "",
-    "company": "Salesforce",
-    "role": "SSE",
-    "yoe": 10,
-    "base": 60,
-    "total": null
-  },
-  {
     "id": 7179692,
     "date": "2025-09-11T17:05:11.385493+00:00",
     "location": "Bengaluru",
@@ -15603,7 +15813,7 @@
     "id": 7179109,
     "date": "2025-09-11T14:10:16.536923+00:00",
     "location": "",
-    "company": "Sigmoid Analytics",
+    "company": "Sigmoid",
     "role": "SDE 2",
     "yoe": 3,
     "base": 26,
@@ -15633,7 +15843,7 @@
     "id": 7177985,
     "date": "2025-09-11T07:51:32.705679+00:00",
     "location": "Bengaluru",
-    "company": "Make My Trip",
+    "company": "MakeMyTrip",
     "role": "SSE",
     "yoe": 5,
     "base": 35,
@@ -15787,7 +15997,7 @@
     "role": "Intern",
     "yoe": 0.2,
     "base": 17.5,
-    "total": 41.5
+    "total": 25
   },
   {
     "id": 7166280,
@@ -15808,16 +16018,6 @@
     "yoe": 5,
     "base": 48,
     "total": 68
-  },
-  {
-    "id": 7163179,
-    "date": "2025-09-07T03:08:41.801811+00:00",
-    "location": "Bengaluru",
-    "company": "LinkedIn",
-    "role": "SDE",
-    "yoe": 2.7,
-    "base": 38,
-    "total": 62
   },
   {
     "id": 7162893,
@@ -15887,7 +16087,7 @@
     "role": "SDE 2",
     "yoe": 3,
     "base": 32,
-    "total": 36.55
+    "total": 50
   },
   {
     "id": 7158253,
@@ -15953,7 +16153,7 @@
     "id": 7156949,
     "date": "2025-09-05T03:20:18.632876+00:00",
     "location": "",
-    "company": "Super Money",
+    "company": "Super.money",
     "role": "SDE 3",
     "yoe": 6,
     "base": 55,
@@ -16063,7 +16263,7 @@
     "id": 7152331,
     "date": "2025-09-03T17:58:00.856711+00:00",
     "location": "",
-    "company": "Moody'S Analytics",
+    "company": "Moody's",
     "role": "SDE 1",
     "yoe": 1,
     "base": 23,
@@ -16073,7 +16273,7 @@
     "id": 7152093,
     "date": "2025-09-03T16:44:53.807581+00:00",
     "location": "Gurugram",
-    "company": "Gobblecube.Ai",
+    "company": "Gobblecube.ai",
     "role": "SDE 2",
     "yoe": 4.5,
     "base": 35,
@@ -16173,7 +16373,7 @@
     "id": 7146782,
     "date": "2025-09-02T05:22:43.343452+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE 1",
     "yoe": 3.3,
     "base": 17.45,
@@ -16193,7 +16393,7 @@
     "id": 7146394,
     "date": "2025-09-02T02:08:55.397590+00:00",
     "location": "",
-    "company": "Paypay Japan",
+    "company": "PayPay",
     "role": "N/A",
     "yoe": 6,
     "base": 53.75,
@@ -16288,16 +16488,6 @@
     "yoe": null,
     "base": null,
     "total": null
-  },
-  {
-    "id": 7140106,
-    "date": "2025-08-31T03:09:12.441897+00:00",
-    "location": "Bengaluru",
-    "company": "LinkedIn",
-    "role": "SDE",
-    "yoe": 2.7,
-    "base": 38.0,
-    "total": 62
   },
   {
     "id": 7139305,
@@ -16413,7 +16603,7 @@
     "id": 7128268,
     "date": "2025-08-27T15:32:36.404593+00:00",
     "location": "",
-    "company": "Arrise Pragmatic Play",
+    "company": "Arrise",
     "role": "SDE 2",
     "yoe": 3.2,
     "base": 28,
@@ -16443,7 +16633,7 @@
     "id": 7127913,
     "date": "2025-08-27T13:23:27.929649+00:00",
     "location": "Bengaluru",
-    "company": "Hme",
+    "company": "HME",
     "role": "Staff Engineer",
     "yoe": 8,
     "base": 37,
@@ -16530,10 +16720,20 @@
     "total": 29.01
   },
   {
+    "id": 7124360,
+    "date": "2025-08-26T11:46:34.209443+00:00",
+    "location": "Bengaluru",
+    "company": "JPMorgan Chase",
+    "role": "Data Engineer 3",
+    "yoe": 6.5,
+    "base": null,
+    "total": 35
+  },
+  {
     "id": 7124104,
     "date": "2025-08-26T10:23:15.762021+00:00",
     "location": "Hyderabad",
-    "company": "Yext Inc",
+    "company": "Yext",
     "role": "SDE 1",
     "yoe": 0.5,
     "base": 9.0,
@@ -16633,7 +16833,7 @@
     "id": 7119294,
     "date": "2025-08-25T04:26:19.077849+00:00",
     "location": "Gurugram",
-    "company": "Olx",
+    "company": "OLX",
     "role": "SDE",
     "yoe": 3.7,
     "base": 24,
@@ -16678,6 +16878,16 @@
     "yoe": 2,
     "base": 20,
     "total": 22
+  },
+  {
+    "id": 7114848,
+    "date": "2025-08-24T02:13:58.957777+00:00",
+    "location": "",
+    "company": "IDFC First Bank",
+    "role": "SDE",
+    "yoe": 0,
+    "base": 14,
+    "total": 18.1
   },
   {
     "id": 7114478,
@@ -16728,16 +16938,6 @@
     "yoe": 0.0,
     "base": 19.17,
     "total": 26
-  },
-  {
-    "id": 7110377,
-    "date": "2025-08-22T14:20:44.832825+00:00",
-    "location": "",
-    "company": "JPMorgan Chase",
-    "role": "SDE",
-    "yoe": 4,
-    "base": 19,
-    "total": null
   },
   {
     "id": 7108537,
@@ -16843,7 +17043,7 @@
     "id": 7105040,
     "date": "2025-08-21T03:45:47.200990+00:00",
     "location": "Bengaluru",
-    "company": "Autonomize Ai",
+    "company": "Autonomize AI",
     "role": "SDE 2",
     "yoe": 8,
     "base": 36,
@@ -16878,16 +17078,6 @@
     "yoe": 9,
     "base": 33,
     "total": 42
-  },
-  {
-    "id": 7099989,
-    "date": "2025-08-19T14:48:54.207889+00:00",
-    "location": "",
-    "company": "Colortokens",
-    "role": "N/A",
-    "yoe": 4.3,
-    "base": 39,
-    "total": 39
   },
   {
     "id": 7099708,
@@ -16953,7 +17143,7 @@
     "id": 7096893,
     "date": "2025-08-18T20:47:26.400809+00:00",
     "location": "",
-    "company": "Colortokens | Mts Iv",
+    "company": "ColorTokens",
     "role": "N/A",
     "yoe": 4.3,
     "base": 39,
@@ -16977,7 +17167,7 @@
     "role": "N/A",
     "yoe": 0,
     "base": 16.5,
-    "total": 48.0
+    "total": 29.5
   },
   {
     "id": 7089856,
@@ -17073,7 +17263,7 @@
     "id": 7083282,
     "date": "2025-08-15T08:17:29.310157+00:00",
     "location": "",
-    "company": "Merck Msd",
+    "company": "MSD",
     "role": "N/A",
     "yoe": null,
     "base": 30,
@@ -17296,7 +17486,7 @@
     "company": "N-able",
     "role": "N/A",
     "yoe": null,
-    "base": 4.9,
+    "base": 14,
     "total": 15.2
   },
   {
@@ -17463,7 +17653,7 @@
     "id": 7052542,
     "date": "2025-08-06T19:44:58.683448+00:00",
     "location": "",
-    "company": "Retail Giant",
+    "company": "MNC",
     "role": "Senior Data Scientist",
     "yoe": 4.5,
     "base": 21.75,
@@ -17513,7 +17703,7 @@
     "id": 7050750,
     "date": "2025-08-06T10:03:31.764855+00:00",
     "location": "Gurugram",
-    "company": "Eternal Limited",
+    "company": "Eternal",
     "role": "N/A",
     "yoe": 0,
     "base": 24,
@@ -17777,7 +17967,7 @@
     "role": "Data Engineer 2",
     "yoe": 7,
     "base": 38,
-    "total": 105
+    "total": 46.57
   },
   {
     "id": 7021561,
@@ -17793,7 +17983,7 @@
     "id": 7021539,
     "date": "2025-07-29T19:35:14.110218+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE",
     "yoe": 3.8,
     "base": 22.5,
@@ -17863,11 +18053,21 @@
     "id": 7013990,
     "date": "2025-07-28T03:55:42.044872+00:00",
     "location": "Bengaluru",
-    "company": "Pure Stogare",
+    "company": "Pure Storage",
     "role": "MTS 2",
     "yoe": 0,
     "base": 27,
     "total": 59
+  },
+  {
+    "id": 7012559,
+    "date": "2025-07-27T16:48:09.568499+00:00",
+    "location": "Bengaluru",
+    "company": "ElasticRun",
+    "role": "AI Engineer",
+    "yoe": 3.5,
+    "base": 25.88,
+    "total": 29
   },
   {
     "id": 7012188,
@@ -17983,7 +18183,7 @@
     "id": 7003366,
     "date": "2025-07-25T12:00:19.348468+00:00",
     "location": "",
-    "company": "Drdo",
+    "company": "DRDO",
     "role": "N/A",
     "yoe": 3,
     "base": 25,
@@ -17993,11 +18193,11 @@
     "id": 7003366,
     "date": "2025-07-25T12:00:19.348468+00:00",
     "location": "",
-    "company": "Kpit",
+    "company": "KPIT",
     "role": "N/A",
     "yoe": 3,
     "base": 30,
-    "total": 35
+    "total": null
   },
   {
     "id": 7002570,
@@ -18033,7 +18233,7 @@
     "id": 7000137,
     "date": "2025-07-24T17:57:31.035656+00:00",
     "location": "Bengaluru",
-    "company": "Zs",
+    "company": "ZS Associates",
     "role": "N/A",
     "yoe": 4.3,
     "base": 32,
@@ -18113,7 +18313,7 @@
     "id": 6988064,
     "date": "2025-07-22T00:44:52.998698+00:00",
     "location": "",
-    "company": "Deltax",
+    "company": "DeltaX",
     "role": "N/A",
     "yoe": null,
     "base": 7,
@@ -18193,7 +18393,7 @@
     "id": 6982617,
     "date": "2025-07-20T15:41:26.987398+00:00",
     "location": "Bengaluru",
-    "company": "Fractal Ai",
+    "company": "Fractal",
     "role": "ML Engineer",
     "yoe": 2.9,
     "base": 22,
@@ -18203,7 +18403,7 @@
     "id": 6980914,
     "date": "2025-07-20T06:57:42.826593+00:00",
     "location": "",
-    "company": "Greyorange",
+    "company": "GreyOrange",
     "role": "SSE",
     "yoe": 3.2,
     "base": 22,
@@ -18233,7 +18433,7 @@
     "id": 6977511,
     "date": "2025-07-19T09:50:39.579237+00:00",
     "location": "Remote",
-    "company": "Amex Gbt",
+    "company": "Amex GBT",
     "role": "SDE 1",
     "yoe": 2,
     "base": 21,
@@ -18303,7 +18503,7 @@
     "id": 6973318,
     "date": "2025-07-18T07:44:00.359746+00:00",
     "location": "",
-    "company": "Lloyds",
+    "company": "Lloyds Banking Group",
     "role": "SDE",
     "yoe": 3.5,
     "base": 22,
@@ -18313,7 +18513,7 @@
     "id": 6973318,
     "date": "2025-07-18T07:44:00.359746+00:00",
     "location": "",
-    "company": "Ncr",
+    "company": "NCR",
     "role": "SDE",
     "yoe": 3.5,
     "base": 24,
@@ -18338,26 +18538,6 @@
     "yoe": 4,
     "base": 31,
     "total": 61.4
-  },
-  {
-    "id": 6970631,
-    "date": "2025-07-17T12:36:56.623775+00:00",
-    "location": "Bengaluru",
-    "company": "BigBasket",
-    "role": "SSE",
-    "yoe": 3,
-    "base": 35,
-    "total": 36
-  },
-  {
-    "id": 6970631,
-    "date": "2025-07-17T12:36:56.623775+00:00",
-    "location": "Bengaluru",
-    "company": "PeakMind",
-    "role": "Lead Engineer",
-    "yoe": 3,
-    "base": 30,
-    "total": 30
   },
   {
     "id": 6969426,
@@ -18387,7 +18567,7 @@
     "role": "SSE",
     "yoe": 3,
     "base": 35,
-    "total": 36
+    "total": null
   },
   {
     "id": 6968404,
@@ -18560,16 +18740,6 @@
     "total": 57.75
   },
   {
-    "id": 6959385,
-    "date": "2025-07-14T21:21:25.040130+00:00",
-    "location": "Hyderabad",
-    "company": "Qualcomm",
-    "role": "SDE",
-    "yoe": 1.6,
-    "base": 22,
-    "total": null
-  },
-  {
     "id": 6959379,
     "date": "2025-07-14T21:16:22.476475+00:00",
     "location": "",
@@ -18613,7 +18783,7 @@
     "id": 6950565,
     "date": "2025-07-12T17:47:37.920797+00:00",
     "location": "",
-    "company": "Ust Global",
+    "company": "UST",
     "role": "SDE 1",
     "yoe": 1,
     "base": null,
@@ -18653,7 +18823,7 @@
     "id": 6947345,
     "date": "2025-07-11T17:18:15.636739+00:00",
     "location": "Gurugram",
-    "company": "Graviton Research Llc",
+    "company": "Graviton",
     "role": "SDE",
     "yoe": 3,
     "base": 60,
@@ -18698,16 +18868,6 @@
     "yoe": 4.8,
     "base": 46.5,
     "total": 52
-  },
-  {
-    "id": 6946388,
-    "date": "2025-07-11T11:38:32.664494+00:00",
-    "location": "",
-    "company": "Adobe",
-    "role": "Staff Engineer",
-    "yoe": 9,
-    "base": 46,
-    "total": 82.9
   },
   {
     "id": 6946387,
@@ -18793,7 +18953,7 @@
     "id": 6942088,
     "date": "2025-07-10T08:17:43.943695+00:00",
     "location": "",
-    "company": "Ltts",
+    "company": "LTTS",
     "role": "N/A",
     "yoe": 6,
     "base": 36,
@@ -18887,7 +19047,7 @@
     "role": "Analyst",
     "yoe": 2,
     "base": 25,
-    "total": 33.3
+    "total": 29
   },
   {
     "id": 6938113,
@@ -18923,7 +19083,7 @@
     "id": 6938074,
     "date": "2025-07-09T07:23:14.621944+00:00",
     "location": "",
-    "company": "Adobe Mts-2",
+    "company": "Adobe",
     "role": "MTS 2",
     "yoe": 2,
     "base": 26,
@@ -18937,7 +19097,7 @@
     "role": "SDE 2",
     "yoe": 5,
     "base": 39,
-    "total": 44.85
+    "total": 75
   },
   {
     "id": 6937348,
@@ -18953,7 +19113,7 @@
     "id": 6937348,
     "date": "2025-07-09T04:05:21.137476+00:00",
     "location": "",
-    "company": "Cloudangles",
+    "company": "CloudAngles",
     "role": "SDE",
     "yoe": 3.2,
     "base": 14,
@@ -19013,7 +19173,7 @@
     "id": 6933952,
     "date": "2025-07-08T06:56:02.457328+00:00",
     "location": "Pune",
-    "company": "Arista",
+    "company": "Arista Networks",
     "role": "SDE 2",
     "yoe": 3.8,
     "base": 28,
@@ -19033,7 +19193,7 @@
     "id": 6932054,
     "date": "2025-07-07T17:04:21.460814+00:00",
     "location": "",
-    "company": "Lowes",
+    "company": "Lowe's",
     "role": "Analyst",
     "yoe": 3,
     "base": 21,
@@ -19073,7 +19233,7 @@
     "id": 6926481,
     "date": "2025-07-06T07:19:39.411263+00:00",
     "location": "",
-    "company": "D.E.Shaw",
+    "company": "D. E. Shaw",
     "role": "MTS",
     "yoe": null,
     "base": 34,
@@ -19103,7 +19263,7 @@
     "id": 6926481,
     "date": "2025-07-06T07:19:39.411263+00:00",
     "location": "",
-    "company": "Bharatgen",
+    "company": "BharatGen",
     "role": "ML Engineer",
     "yoe": null,
     "base": 33.38,
@@ -19113,17 +19273,17 @@
     "id": 6926481,
     "date": "2025-07-06T07:19:39.411263+00:00",
     "location": "",
-    "company": "Motorq",
+    "company": "MotorQ",
     "role": "SDE",
     "yoe": null,
     "base": 29,
-    "total": 100.0
+    "total": 46.75
   },
   {
     "id": 6926481,
     "date": "2025-07-06T07:19:39.411263+00:00",
     "location": "",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE",
     "yoe": null,
     "base": null,
@@ -19143,7 +19303,7 @@
     "id": 6926481,
     "date": "2025-07-06T07:19:39.411263+00:00",
     "location": "",
-    "company": "Mathworks",
+    "company": "MathWorks",
     "role": "SDE",
     "yoe": null,
     "base": null,
@@ -19207,7 +19367,7 @@
     "role": "SDE 2",
     "yoe": 3,
     "base": 42,
-    "total": 62
+    "total": 64
   },
   {
     "id": 6919014,
@@ -19383,7 +19543,7 @@
     "id": 6909638,
     "date": "2025-07-02T05:11:00.736480+00:00",
     "location": "",
-    "company": "Doordash",
+    "company": "DoorDash",
     "role": "SDE 2",
     "yoe": 4,
     "base": 41,
@@ -19393,7 +19553,7 @@
     "id": 6909424,
     "date": "2025-07-02T03:51:16.578571+00:00",
     "location": "",
-    "company": "Sap Ariba",
+    "company": "SAP",
     "role": "SDE 2",
     "yoe": 4,
     "base": 24,
@@ -19483,7 +19643,7 @@
     "id": 6907056,
     "date": "2025-07-01T12:07:09.372714+00:00",
     "location": "Bengaluru",
-    "company": "Samsung R And D Banglore",
+    "company": "Samsung",
     "role": "SSE",
     "yoe": 2,
     "base": 19,
@@ -19513,7 +19673,7 @@
     "id": 6903632,
     "date": "2025-06-30T16:33:15.472981+00:00",
     "location": "Hyderabad",
-    "company": "Cyberark",
+    "company": "CyberArk",
     "role": "SDE",
     "yoe": 5,
     "base": 22,
@@ -19543,7 +19703,7 @@
     "id": 6901762,
     "date": "2025-06-30T07:36:27.318831+00:00",
     "location": "Bengaluru",
-    "company": "Redhat",
+    "company": "Red Hat",
     "role": "SSE",
     "yoe": 7.2,
     "base": 40,
@@ -19573,7 +19733,7 @@
     "id": 6900907,
     "date": "2025-06-30T03:34:04.305701+00:00",
     "location": "",
-    "company": "Healthcare Firm",
+    "company": "MNC",
     "role": "Data Scientist",
     "yoe": 0,
     "base": 20,
@@ -19693,7 +19853,7 @@
     "id": 6892751,
     "date": "2025-06-27T16:02:48.032999+00:00",
     "location": "",
-    "company": "Arrise Pragmatic Play",
+    "company": "Arrise",
     "role": "SDE 1",
     "yoe": 4,
     "base": 37,
@@ -19745,7 +19905,7 @@
     "location": "",
     "company": "UKG",
     "role": "Lead Engineer",
-    "yoe": 4.1,
+    "yoe": 4.8,
     "base": 33,
     "total": null
   },
@@ -19783,7 +19943,7 @@
     "id": 6889168,
     "date": "2025-06-26T17:08:37.418587+00:00",
     "location": "Pune",
-    "company": "Msci",
+    "company": "MSCI",
     "role": "SDET",
     "yoe": 5.4,
     "base": 25,
@@ -19826,8 +19986,8 @@
     "company": "Thinkpalm Technologies",
     "role": "SDET",
     "yoe": 2.1,
-    "base": 60.0,
-    "total": 70.0
+    "base": 6,
+    "total": 7
   },
   {
     "id": 6888328,
@@ -19836,8 +19996,8 @@
     "company": "KLA Tencor",
     "role": "SDET",
     "yoe": 2.2,
-    "base": 65.0,
-    "total": 75.0
+    "base": 6.5,
+    "total": 7.5
   },
   {
     "id": 6888300,
@@ -19957,7 +20117,7 @@
     "role": "SDE 2",
     "yoe": 2,
     "base": 24,
-    "total": 72
+    "total": 48
   },
   {
     "id": 6881723,
@@ -20033,7 +20193,7 @@
     "id": 6881140,
     "date": "2025-06-24T16:03:17.295723+00:00",
     "location": "",
-    "company": "Kotak Manhindra Bank",
+    "company": "Kotak",
     "role": "SDE 2",
     "yoe": 4,
     "base": 42,
@@ -20106,7 +20266,7 @@
     "company": "Fractal",
     "role": "Data Scientist",
     "yoe": 1.3,
-    "base": 9.4,
+    "base": 19.1,
     "total": 21.0
   },
   {
@@ -20203,7 +20363,7 @@
     "id": 6873984,
     "date": "2025-06-22T18:16:16.304389+00:00",
     "location": "Bengaluru",
-    "company": "Jp Morgan And Chase Co.",
+    "company": "JPMorgan Chase",
     "role": "SDE 2",
     "yoe": 3.8,
     "base": 29,
@@ -20225,8 +20385,8 @@
     "location": "Bengaluru",
     "company": "Gallagher",
     "role": "SSE",
-    "yoe": 3.1,
-    "base": 11.7,
+    "yoe": 3.8,
+    "base": 29.2,
     "total": 31.7
   },
   {
@@ -20235,7 +20395,7 @@
     "location": "Bengaluru",
     "company": "Wayfair",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 32,
     "total": 34
   },
@@ -20353,7 +20513,7 @@
     "id": 6864517,
     "date": "2025-06-20T07:04:09.465404+00:00",
     "location": "",
-    "company": "Factri.Ai",
+    "company": "Factri.ai",
     "role": "Product Engineer",
     "yoe": 0,
     "base": 8,
@@ -20423,7 +20583,7 @@
     "id": 6864375,
     "date": "2025-06-20T06:24:14.477337+00:00",
     "location": "",
-    "company": "Ibm Labs",
+    "company": "IBM",
     "role": "N/A",
     "yoe": 8,
     "base": 38,
@@ -20515,7 +20675,7 @@
     "location": "",
     "company": "DP World",
     "role": "SDE 2",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 50,
     "total": 57
   },
@@ -20635,7 +20795,7 @@
     "location": "Gurugram",
     "company": "DP World",
     "role": "SDE 2",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 49.28,
     "total": 56
   },
@@ -20645,7 +20805,7 @@
     "location": "Gurugram",
     "company": "Kotak",
     "role": "SDE 2",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 50,
     "total": 57
   },
@@ -20663,7 +20823,7 @@
     "id": 6850615,
     "date": "2025-06-16T13:51:14.306761+00:00",
     "location": "",
-    "company": "Mts",
+    "company": "Salesforce",
     "role": "SDE",
     "yoe": 3,
     "base": 30,
@@ -20773,7 +20933,7 @@
     "id": 6846232,
     "date": "2025-06-15T10:59:44.854167+00:00",
     "location": "Bengaluru",
-    "company": "Flipkart Cleartrip",
+    "company": "Cleartrip",
     "role": "SDE 2",
     "yoe": 3.6,
     "base": 29,
@@ -20817,7 +20977,7 @@
     "role": "SDE 1",
     "yoe": 1,
     "base": 19.17,
-    "total": 46.38
+    "total": 27.92
   },
   {
     "id": 6843755,
@@ -20923,7 +21083,7 @@
     "id": 6839641,
     "date": "2025-06-13T12:42:58.419477+00:00",
     "location": "",
-    "company": "Hft1",
+    "company": "HFT Firm",
     "role": "SDE",
     "yoe": 0,
     "base": 38,
@@ -20933,7 +21093,7 @@
     "id": 6839641,
     "date": "2025-06-13T12:42:58.419477+00:00",
     "location": "",
-    "company": "Hft2",
+    "company": "HFT Firm",
     "role": "Analyst",
     "yoe": 0,
     "base": 30,
@@ -20973,7 +21133,7 @@
     "id": 6839259,
     "date": "2025-06-13T10:18:13.582591+00:00",
     "location": "Bengaluru",
-    "company": "Solarwinds",
+    "company": "SolarWinds",
     "role": "Staff Engineer",
     "yoe": 8,
     "base": 50,
@@ -20987,7 +21147,7 @@
     "role": "SDE",
     "yoe": 1.8,
     "base": 22,
-    "total": 41.3
+    "total": 26.6
   },
   {
     "id": 6838583,
@@ -21145,7 +21305,7 @@
     "location": "Bengaluru",
     "company": "Goldman Sachs",
     "role": "Analyst",
-    "yoe": 1.1,
+    "yoe": 1.8,
     "base": 29,
     "total": 34.5
   },
@@ -21153,7 +21313,7 @@
     "id": 6833378,
     "date": "2025-06-11T16:43:09.173177+00:00",
     "location": "Bengaluru",
-    "company": "Hft",
+    "company": "HFT Firm",
     "role": "SRE",
     "yoe": 0.5,
     "base": 13,
@@ -21253,7 +21413,7 @@
     "id": 6827446,
     "date": "2025-06-09T21:59:20.710790+00:00",
     "location": "Mumbai",
-    "company": "IDFC",
+    "company": "IDFC First Bank",
     "role": "Senior Data Scientist",
     "yoe": 4.5,
     "base": 42,
@@ -21295,7 +21455,7 @@
     "location": "",
     "company": "Cohesity",
     "role": "N/A",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 23.32,
     "total": 35.08
   },
@@ -21477,7 +21637,7 @@
     "role": "SDE 1",
     "yoe": 2,
     "base": 23,
-    "total": 46
+    "total": 28
   },
   {
     "id": 6814108,
@@ -21487,7 +21647,7 @@
     "role": "SDE 1",
     "yoe": 2,
     "base": 19,
-    "total": 45
+    "total": 22.75
   },
   {
     "id": 6813763,
@@ -21497,7 +21657,7 @@
     "role": "SDE 2",
     "yoe": null,
     "base": 18,
-    "total": 39
+    "total": 20.75
   },
   {
     "id": 6813763,
@@ -21507,7 +21667,7 @@
     "role": "SDE 2",
     "yoe": null,
     "base": 20,
-    "total": 38.5
+    "total": 24.13
   },
   {
     "id": 6813568,
@@ -21643,7 +21803,7 @@
     "id": 6806195,
     "date": "2025-06-03T04:11:24.810165+00:00",
     "location": "Bengaluru",
-    "company": "Amazon Auta",
+    "company": "Amazon",
     "role": "SDE 1",
     "yoe": 0,
     "base": 19.17,
@@ -21665,7 +21825,7 @@
     "location": "",
     "company": "Flipkart",
     "role": "SDE 2",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 27,
     "total": 30.5
   },
@@ -21727,7 +21887,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 19.17,
-    "total": 46.38
+    "total": 26.42
   },
   {
     "id": 6800937,
@@ -21835,7 +21995,7 @@
     "location": "Bengaluru",
     "company": "InMobi",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 30,
     "total": 37
   },
@@ -21845,7 +22005,7 @@
     "location": "Mumbai",
     "company": "Zeta",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 32,
     "total": 38
   },
@@ -21855,7 +22015,7 @@
     "location": "Gurugram",
     "company": "Nielsen",
     "role": "MTS 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 26,
     "total": 28
   },
@@ -21865,7 +22025,7 @@
     "location": "Pune",
     "company": "Mastercard",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 28,
     "total": 31
   },
@@ -21875,7 +22035,7 @@
     "location": "Pune",
     "company": "UKG",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 23,
     "total": 28
   },
@@ -21903,7 +22063,7 @@
     "id": 6794947,
     "date": "2025-05-30T07:14:21.315914+00:00",
     "location": "",
-    "company": "Phone Pe",
+    "company": "PhonePe",
     "role": "SDE",
     "yoe": 3,
     "base": 32,
@@ -21913,7 +22073,7 @@
     "id": 6794947,
     "date": "2025-05-30T07:14:21.315914+00:00",
     "location": "",
-    "company": "Media.Net",
+    "company": "Media.net",
     "role": "SDE",
     "yoe": null,
     "base": 32,
@@ -21958,6 +22118,16 @@
     "yoe": 4.0,
     "base": 44,
     "total": 73.5
+  },
+  {
+    "id": 6793186,
+    "date": "2025-05-29T15:26:45.084239+00:00",
+    "location": "Hyderabad",
+    "company": "D. E. Shaw",
+    "role": "Member Tech",
+    "yoe": 0,
+    "base": 34,
+    "total": 46
   },
   {
     "id": 6792816,
@@ -22043,7 +22213,7 @@
     "id": 6790276,
     "date": "2025-05-28T16:05:59.752731+00:00",
     "location": "",
-    "company": "Gs Associate",
+    "company": "Goldman Sachs",
     "role": "Associate",
     "yoe": null,
     "base": 29,
@@ -22057,7 +22227,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 19.17,
-    "total": 46.38
+    "total": 26.42
   },
   {
     "id": 6789913,
@@ -22165,7 +22335,7 @@
     "location": "",
     "company": "Cohesity",
     "role": "MTS 2",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 34,
     "total": null
   },
@@ -22175,7 +22345,7 @@
     "location": "",
     "company": "Google",
     "role": "SDE 1",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 25,
     "total": null
   },
@@ -22185,7 +22355,7 @@
     "location": "",
     "company": "Goldman Sachs",
     "role": "Analyst",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 29,
     "total": 52.5
   },
@@ -22273,7 +22443,7 @@
     "id": 6773136,
     "date": "2025-05-23T13:48:52.249425+00:00",
     "location": "Pune",
-    "company": "Lattice Semiconductors",
+    "company": "Lattice Semiconductor",
     "role": "SDE 3",
     "yoe": 3,
     "base": 26,
@@ -22373,7 +22543,7 @@
     "id": 6767760,
     "date": "2025-05-21T17:31:14.794181+00:00",
     "location": "Bengaluru",
-    "company": "Cindcx",
+    "company": "CoinDCX",
     "role": "SDE 1",
     "yoe": 1.9,
     "base": 26,
@@ -22385,9 +22555,9 @@
     "location": "",
     "company": "Kotak",
     "role": "SDE 2",
-    "yoe": 0,
+    "yoe": null,
     "base": 50,
-    "total": 75
+    "total": 70
   },
   {
     "id": 6767229,
@@ -22507,7 +22677,7 @@
     "role": "SDE 1",
     "yoe": 3,
     "base": 35.4,
-    "total": 36.5
+    "total": 59.59
   },
   {
     "id": 6763430,
@@ -22537,7 +22707,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 19.17,
-    "total": 48
+    "total": 28
   },
   {
     "id": 6763043,
@@ -22547,7 +22717,7 @@
     "role": "ML Engineer",
     "yoe": 0,
     "base": 30,
-    "total": 54
+    "total": 40.5
   },
   {
     "id": 6763043,
@@ -22563,11 +22733,11 @@
     "id": 6762737,
     "date": "2025-05-20T09:31:08.003314+00:00",
     "location": "",
-    "company": "Adobe Mts 2 C++ (2025)",
+    "company": "Adobe",
     "role": "MTS 2",
     "yoe": null,
     "base": 26,
-    "total": 91.52441
+    "total": 48.79
   },
   {
     "id": 6762715,
@@ -22683,7 +22853,7 @@
     "id": 6753504,
     "date": "2025-05-17T13:40:35.767069+00:00",
     "location": "",
-    "company": "Gs Analyst",
+    "company": "Goldman Sachs",
     "role": "Analyst",
     "yoe": null,
     "base": 22,
@@ -22697,7 +22867,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 19.17,
-    "total": 46.38
+    "total": 26.42
   },
   {
     "id": 6753091,
@@ -22758,6 +22928,16 @@
     "yoe": 4.6,
     "base": 25,
     "total": null
+  },
+  {
+    "id": 6750237,
+    "date": "2025-05-16T13:22:52.550262+00:00",
+    "location": "",
+    "company": "Indeed",
+    "role": "N/A",
+    "yoe": 3,
+    "base": 26,
+    "total": 42
   },
   {
     "id": 6750117,
@@ -22855,7 +23035,7 @@
     "location": "Remote",
     "company": "Oracle",
     "role": "SMTS",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 34.25,
     "total": 42.75
   },
@@ -22997,7 +23177,7 @@
     "role": "Data Scientist",
     "yoe": 0.5,
     "base": 20,
-    "total": 30
+    "total": 22.5
   },
   {
     "id": 6740368,
@@ -23007,7 +23187,7 @@
     "role": "Data Scientist",
     "yoe": 0.5,
     "base": 30,
-    "total": 48
+    "total": 37.5
   },
   {
     "id": 6740295,
@@ -23155,7 +23335,7 @@
     "location": "Bengaluru",
     "company": "Google",
     "role": "SDE 2",
-    "yoe": 1.1,
+    "yoe": 1.9,
     "base": 24,
     "total": 45.29
   },
@@ -23167,7 +23347,7 @@
     "role": "SDE 1",
     "yoe": 0.9,
     "base": 19.17,
-    "total": 46.38
+    "total": 26.42
   },
   {
     "id": 6728867,
@@ -23185,7 +23365,7 @@
     "location": "Mumbai",
     "company": "Zeta",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 27,
     "total": 31.69
   },
@@ -23213,7 +23393,7 @@
     "id": 6728001,
     "date": "2025-05-09T12:27:00.423139+00:00",
     "location": "Bengaluru",
-    "company": "Super.Money Flipkart",
+    "company": "Super.money",
     "role": "SDE 2",
     "yoe": 3.5,
     "base": 35,
@@ -23373,7 +23553,7 @@
     "id": 6722459,
     "date": "2025-05-07T08:41:16.025125+00:00",
     "location": "Bengaluru",
-    "company": "Servicemax",
+    "company": "ServiceMax",
     "role": "SSE",
     "yoe": 5.8,
     "base": 25.2,
@@ -23473,7 +23653,7 @@
     "id": 6717948,
     "date": "2025-05-05T19:08:00.743447+00:00",
     "location": "Bengaluru",
-    "company": "Super.Money By Flipkart",
+    "company": "Super.money",
     "role": "SDE 1",
     "yoe": 1.9,
     "base": 22,
@@ -23493,7 +23673,7 @@
     "id": 6716571,
     "date": "2025-05-05T10:26:01.571143+00:00",
     "location": "Bengaluru",
-    "company": "Goto Financial",
+    "company": "GoTo Financial",
     "role": "SDE 2",
     "yoe": 3,
     "base": 25,
@@ -23557,7 +23737,7 @@
     "role": "SDE 3",
     "yoe": 3.9,
     "base": 41,
-    "total": 52
+    "total": 42
   },
   {
     "id": 6716211,
@@ -23715,7 +23895,7 @@
     "location": "Bengaluru",
     "company": "Alteryx",
     "role": "SDE 2",
-    "yoe": 1.1,
+    "yoe": 1.8,
     "base": 30.74,
     "total": 34.87
   },
@@ -23790,16 +23970,6 @@
     "total": 30.87
   },
   {
-    "id": 6704335,
-    "date": "2025-05-01T08:23:12.799319+00:00",
-    "location": "Hyderabad",
-    "company": "Adp",
-    "role": "SDE",
-    "yoe": 7.8,
-    "base": 33.5,
-    "total": null
-  },
-  {
     "id": 6703079,
     "date": "2025-04-30T18:21:10.618818+00:00",
     "location": "Bengaluru",
@@ -23845,7 +24015,7 @@
     "location": "",
     "company": "Microsoft",
     "role": "SDE 2",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 32,
     "total": 50.0
   },
@@ -23855,7 +24025,7 @@
     "location": "Bengaluru",
     "company": "6Sense",
     "role": "SDE 3",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 43,
     "total": 50.0
   },
@@ -23865,7 +24035,7 @@
     "location": "Bengaluru",
     "company": "Cohesity",
     "role": "MTS 3",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 43,
     "total": 50.0
   },
@@ -24017,7 +24187,7 @@
     "role": "SDE 2",
     "yoe": 4.5,
     "base": 44,
-    "total": 84.88
+    "total": 64.5
   },
   {
     "id": 6696559,
@@ -24063,7 +24233,7 @@
     "id": 6694352,
     "date": "2025-04-28T05:52:43.716229+00:00",
     "location": "",
-    "company": "Games 24X7",
+    "company": "Games24x7",
     "role": "SDE 1",
     "yoe": 1.9,
     "base": 25,
@@ -24093,7 +24263,7 @@
     "id": 6690460,
     "date": "2025-04-27T02:31:56.566989+00:00",
     "location": "",
-    "company": "Blackline Systems",
+    "company": "BlackLine",
     "role": "N/A",
     "yoe": 10,
     "base": 43,
@@ -24135,7 +24305,7 @@
     "location": "",
     "company": "PayPal",
     "role": "SDE 3",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 33.4,
     "total": 49
   },
@@ -24145,7 +24315,7 @@
     "location": "",
     "company": "Microsoft",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 28.65,
     "total": 31.0
   },
@@ -24185,7 +24355,7 @@
     "location": "",
     "company": "JPMorgan Chase",
     "role": "SDE 1",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 29,
     "total": 35.4
   },
@@ -24195,7 +24365,7 @@
     "location": "",
     "company": "Oracle",
     "role": "MTS",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 28.87,
     "total": 45.47
   },
@@ -24225,7 +24395,7 @@
     "location": "",
     "company": "Amazon",
     "role": "SDE 2",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 39,
     "total": 56
   },
@@ -24235,7 +24405,7 @@
     "location": "",
     "company": "PhonePe",
     "role": "SDE",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 30,
     "total": 37.5
   },
@@ -24335,7 +24505,7 @@
     "location": "Bengaluru",
     "company": "Walmart",
     "role": "SDE 3",
-    "yoe": 3.1,
+    "yoe": 3.9,
     "base": 24.1,
     "total": 29.7
   },
@@ -24343,9 +24513,9 @@
     "id": 6676042,
     "date": "2025-04-22T05:08:58.657717+00:00",
     "location": "Bengaluru",
-    "company": "Gracenote Nielsen",
+    "company": "Nielsen",
     "role": "SSE",
-    "yoe": 3.1,
+    "yoe": 3.9,
     "base": 30,
     "total": 33
   },
@@ -24355,19 +24525,9 @@
     "location": "Remote",
     "company": "Genea",
     "role": "SSE",
-    "yoe": 3.1,
+    "yoe": 3.9,
     "base": 28,
     "total": 29.7
-  },
-  {
-    "id": 6675091,
-    "date": "2025-04-21T18:19:26.531172+00:00",
-    "location": "Bengaluru",
-    "company": "IBM",
-    "role": "SDE",
-    "yoe": 4,
-    "base": 15,
-    "total": 15.0
   },
   {
     "id": 6674756,
@@ -24473,7 +24633,7 @@
     "id": 6666118,
     "date": "2025-04-19T07:25:24.185696+00:00",
     "location": "",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE",
     "yoe": 9,
     "base": 45,
@@ -24523,7 +24683,7 @@
     "id": 6664958,
     "date": "2025-04-18T19:29:00.247992+00:00",
     "location": "Bengaluru",
-    "company": "Optum Uhg",
+    "company": "Optum",
     "role": "SSE",
     "yoe": 2.3,
     "base": 19,
@@ -24545,7 +24705,7 @@
     "location": "Hyderabad",
     "company": "ServiceNow",
     "role": "SSE",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 35,
     "total": 51.7
   },
@@ -24627,7 +24787,7 @@
     "role": "SDE",
     "yoe": 1,
     "base": 15,
-    "total": 30.535
+    "total": 20.4
   },
   {
     "id": 6659392,
@@ -24763,7 +24923,7 @@
     "id": 6653228,
     "date": "2025-04-15T11:38:53.510363+00:00",
     "location": "",
-    "company": "Sensehq",
+    "company": "Sense HQ",
     "role": "SDE",
     "yoe": 2.5,
     "base": 38,
@@ -24793,7 +24953,7 @@
     "id": 6653228,
     "date": "2025-04-15T11:38:53.510363+00:00",
     "location": "",
-    "company": "Appdynamics",
+    "company": "AppDynamics",
     "role": "SDE 2",
     "yoe": 2.5,
     "base": 30,
@@ -24890,26 +25050,6 @@
     "total": 20.9
   },
   {
-    "id": 6650481,
-    "date": "2025-04-14T14:28:17.405425+00:00",
-    "location": "",
-    "company": "Visa",
-    "role": "SDE 1",
-    "yoe": 2,
-    "base": 51,
-    "total": null
-  },
-  {
-    "id": 6650481,
-    "date": "2025-04-14T14:28:17.405425+00:00",
-    "location": "",
-    "company": "Zeta",
-    "role": "SDE 1",
-    "yoe": 2,
-    "base": 99,
-    "total": null
-  },
-  {
     "id": 6647910,
     "date": "2025-04-13T20:22:47.816354+00:00",
     "location": "",
@@ -24923,7 +25063,7 @@
     "id": 6647577,
     "date": "2025-04-13T18:06:09.018297+00:00",
     "location": "Gurugram",
-    "company": "District By Zomato",
+    "company": "Eternal",
     "role": "SDE 1",
     "yoe": null,
     "base": 27,
@@ -24983,7 +25123,7 @@
     "id": 6647083,
     "date": "2025-04-13T15:36:55.133693+00:00",
     "location": "Bengaluru",
-    "company": "Abnormal Security",
+    "company": "Abnormal AI",
     "role": "SDE 2",
     "yoe": 5,
     "base": 48,
@@ -25153,7 +25293,7 @@
     "id": 6636873,
     "date": "2025-04-10T15:11:58.595432+00:00",
     "location": "Bengaluru",
-    "company": "Bt Group",
+    "company": "BT Group",
     "role": "SDE",
     "yoe": 3.2,
     "base": 9.0,
@@ -25447,7 +25587,7 @@
     "role": "SSE",
     "yoe": 6.5,
     "base": 40,
-    "total": 59.6
+    "total": 57.1
   },
   {
     "id": 6619602,
@@ -25457,7 +25597,7 @@
     "role": "SSE",
     "yoe": 6.5,
     "base": 52,
-    "total": 57
+    "total": null
   },
   {
     "id": 6619602,
@@ -25467,7 +25607,7 @@
     "role": "Principal Engineer",
     "yoe": 6.5,
     "base": 48,
-    "total": 67.1
+    "total": 57.1
   },
   {
     "id": 6619285,
@@ -25478,26 +25618,6 @@
     "yoe": 1.0,
     "base": 19.17,
     "total": 46.28
-  },
-  {
-    "id": 6618625,
-    "date": "2025-04-05T13:06:29.287157+00:00",
-    "location": "Hyderabad",
-    "company": "EPAM",
-    "role": "N/A",
-    "yoe": 3.8,
-    "base": 17,
-    "total": 18.05
-  },
-  {
-    "id": 6618625,
-    "date": "2025-04-05T13:06:29.287157+00:00",
-    "location": "Gurugram",
-    "company": "HashedIn",
-    "role": "N/A",
-    "yoe": 3.8,
-    "base": 15,
-    "total": 17.5
   },
   {
     "id": 6618617,
@@ -25513,7 +25633,7 @@
     "id": 6617986,
     "date": "2025-04-05T09:15:18.382829+00:00",
     "location": "Bengaluru",
-    "company": "Visa Inc.",
+    "company": "Visa",
     "role": "SDE 1",
     "yoe": 1.8,
     "base": 17,
@@ -25613,7 +25733,7 @@
     "id": 6610992,
     "date": "2025-04-03T11:36:57.019775+00:00",
     "location": "",
-    "company": "Amazon Firetv Device Os Team",
+    "company": "Amazon",
     "role": "SDE 2",
     "yoe": 5.8,
     "base": null,
@@ -25623,7 +25743,7 @@
     "id": 6610992,
     "date": "2025-04-03T11:36:57.019775+00:00",
     "location": "",
-    "company": "Siemens Eda",
+    "company": "Siemens EDA",
     "role": "SDE",
     "yoe": 5.8,
     "base": null,
@@ -25662,7 +25782,7 @@
   {
     "id": 6608021,
     "date": "2025-04-02T16:03:21.185137+00:00",
-    "location": "Gurgoan",
+    "location": "Gurugram",
     "company": "GoDaddy",
     "role": "SSE",
     "yoe": 3.9,
@@ -25853,7 +25973,7 @@
     "id": 6592108,
     "date": "2025-03-29T09:03:40.396247+00:00",
     "location": "Gurugram",
-    "company": "Tata 1Mg",
+    "company": "Tata 1mg",
     "role": "SDE 1",
     "yoe": 1.1,
     "base": 11,
@@ -25955,255 +26075,15 @@
     "location": "Bengaluru",
     "company": "Walmart",
     "role": "SSE",
-    "yoe": 5.1,
+    "yoe": 5.8,
     "base": 31,
     "total": 44.5
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Goldman Sachs",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Microsoft",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Uber",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Google",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Flipkart",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "EY",
-    "role": "Intern",
-    "yoe": null,
-    "base": 15,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Myntra",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Github",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Major League Hacking (Mlh)",
-    "role": "Intern",
-    "yoe": null,
-    "base": 4,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Agoda",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "LinkedIn",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Rbi",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Mercari",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Kaust",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Atlan",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Amazon",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Juspay",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "American Express",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Cisco",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "ServiceNow",
-    "role": "Intern",
-    "yoe": null,
-    "base": 27.5,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Lowe's",
-    "role": "N/A",
-    "yoe": null,
-    "base": 19,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Walmart",
-    "role": "Intern",
-    "yoe": null,
-    "base": 27,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Intuit",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
-  },
-  {
-    "id": 6586214,
-    "date": "2025-03-27T13:48:28.900848+00:00",
-    "location": "",
-    "company": "Flipkart",
-    "role": "Intern",
-    "yoe": null,
-    "base": null,
-    "total": null
   },
   {
     "id": 6586211,
     "date": "2025-03-27T13:48:01.896423+00:00",
     "location": "",
-    "company": "Nielseniq",
+    "company": "NielsenIQ",
     "role": "SSE",
     "yoe": 4,
     "base": 12.7,
@@ -26345,7 +26225,7 @@
     "location": "Hyderabad",
     "company": "IBM",
     "role": "SDE",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 20,
     "total": 23
   },
@@ -26517,7 +26397,7 @@
     "role": "SSE",
     "yoe": 2,
     "base": 20,
-    "total": 22.6
+    "total": 21.6
   },
   {
     "id": 6567571,
@@ -26603,7 +26483,7 @@
     "id": 6564226,
     "date": "2025-03-21T18:48:37.308856+00:00",
     "location": "",
-    "company": "Optum(Senior Full Stack Developer)",
+    "company": "Optum",
     "role": "SSE",
     "yoe": null,
     "base": 45.3,
@@ -26723,7 +26603,7 @@
     "id": 6558840,
     "date": "2025-03-20T09:54:07.239340+00:00",
     "location": "Bengaluru",
-    "company": "British Telecom Group Bt Group",
+    "company": "BT Group",
     "role": "Data Scientist",
     "yoe": 2.7,
     "base": 18.5,
@@ -26853,7 +26733,7 @@
     "id": 6551666,
     "date": "2025-03-18T14:28:12.450379+00:00",
     "location": "",
-    "company": "Blackline",
+    "company": "BlackLine",
     "role": "SDE",
     "yoe": 2.7,
     "base": 30,
@@ -26913,7 +26793,7 @@
     "id": 6548755,
     "date": "2025-03-17T18:36:44.690570+00:00",
     "location": "",
-    "company": "Kotak Mahindra Bank Sde 2",
+    "company": "Kotak",
     "role": "SDE 2",
     "yoe": 4.5,
     "base": 38.5,
@@ -26923,21 +26803,11 @@
     "id": 6548755,
     "date": "2025-03-17T18:36:44.690570+00:00",
     "location": "",
-    "company": "Optum Ai Senior Full Stack Developer",
+    "company": "Optum",
     "role": "SSE",
     "yoe": 4.5,
     "base": 45.3,
     "total": 57
-  },
-  {
-    "id": 6548695,
-    "date": "2025-03-17T18:23:32.168384+00:00",
-    "location": "Bengaluru",
-    "company": "Goldman Sachs",
-    "role": "SDE 2",
-    "yoe": null,
-    "base": 32,
-    "total": null
   },
   {
     "id": 6547657,
@@ -27063,7 +26933,7 @@
     "id": 6537254,
     "date": "2025-03-14T21:07:13.674724+00:00",
     "location": "Remote",
-    "company": "Apollo.Io",
+    "company": "Apollo.io",
     "role": "SSE",
     "yoe": 6.5,
     "base": 57,
@@ -27127,7 +26997,7 @@
     "role": "SDE 1",
     "yoe": 2.7,
     "base": 22,
-    "total": 59.8
+    "total": 32.7
   },
   {
     "id": 6532170,
@@ -27143,7 +27013,7 @@
     "id": 6532170,
     "date": "2025-03-13T10:24:45.661491+00:00",
     "location": "",
-    "company": "Target Corp",
+    "company": "Target",
     "role": "SSE",
     "yoe": 6.8,
     "base": 40,
@@ -27163,7 +27033,7 @@
     "id": 6531626,
     "date": "2025-03-13T06:54:23.619784+00:00",
     "location": "Bengaluru",
-    "company": "Games24X7",
+    "company": "Games24x7",
     "role": "SDE 1",
     "yoe": 1.6,
     "base": 23,
@@ -27177,7 +27047,7 @@
     "role": "SDE 1",
     "yoe": 1.6,
     "base": 25,
-    "total": 47
+    "total": 32
   },
   {
     "id": 6529070,
@@ -27303,7 +27173,7 @@
     "id": 6519775,
     "date": "2025-03-10T08:53:18.737338+00:00",
     "location": "",
-    "company": "Salesforce Mts",
+    "company": "Salesforce",
     "role": "MTS",
     "yoe": 5,
     "base": 30,
@@ -27323,7 +27193,7 @@
     "id": 6518245,
     "date": "2025-03-09T18:24:07.529654+00:00",
     "location": "Hyderabad",
-    "company": "Factset",
+    "company": "FactSet",
     "role": "N/A",
     "yoe": 3.2,
     "base": 11,
@@ -27353,7 +27223,7 @@
     "id": 6517043,
     "date": "2025-03-09T10:57:46.803078+00:00",
     "location": "Hyderabad",
-    "company": "Fedex",
+    "company": "FedEx",
     "role": "SDE 1",
     "yoe": null,
     "base": 14.5,
@@ -27363,7 +27233,7 @@
     "id": 6516828,
     "date": "2025-03-09T09:36:33.694656+00:00",
     "location": "",
-    "company": "Lg Ad Solutions Formerly Alphonso",
+    "company": "LG Ads",
     "role": "SDE 1",
     "yoe": 0,
     "base": 30,
@@ -27420,16 +27290,6 @@
     "total": 21.33
   },
   {
-    "id": 6512985,
-    "date": "2025-03-08T10:31:13.915680+00:00",
-    "location": "Chennai",
-    "company": "Amazon",
-    "role": "SDE 1",
-    "yoe": 0.7,
-    "base": 19.17,
-    "total": 28
-  },
-  {
     "id": 6512980,
     "date": "2025-03-08T10:30:38.776124+00:00",
     "location": "Chennai",
@@ -27443,7 +27303,7 @@
     "id": 6511963,
     "date": "2025-03-08T06:13:45.994803+00:00",
     "location": "",
-    "company": "De Shaw Associate",
+    "company": "D. E. Shaw",
     "role": "Associate",
     "yoe": null,
     "base": 14,
@@ -27657,7 +27517,7 @@
     "role": "SDE 2",
     "yoe": 4.1,
     "base": 33,
-    "total": 45.0
+    "total": 63
   },
   {
     "id": 6505028,
@@ -27793,7 +27653,7 @@
     "id": 6500412,
     "date": "2025-03-05T13:31:26.063499+00:00",
     "location": "Mumbai",
-    "company": "Unnamed Offer",
+    "company": "Unnamed Company",
     "role": "N/A",
     "yoe": 8,
     "base": null,
@@ -27893,7 +27753,7 @@
     "id": 6495041,
     "date": "2025-03-04T12:31:50.439048+00:00",
     "location": "Bengaluru",
-    "company": "Cleartrip Flipkart",
+    "company": "Cleartrip",
     "role": "SDE 2",
     "yoe": 3,
     "base": 21,
@@ -28073,7 +27933,7 @@
     "id": 6481717,
     "date": "2025-03-01T14:23:11.287891+00:00",
     "location": "Hyderabad",
-    "company": "Microsoft Azure",
+    "company": "Microsoft",
     "role": "SDE 1",
     "yoe": 2.3,
     "base": 23,
@@ -28207,7 +28067,7 @@
     "role": "SSE",
     "yoe": 5.0,
     "base": 38,
-    "total": 98
+    "total": 86
   },
   {
     "id": 6476419,
@@ -28436,7 +28296,7 @@
     "company": "Capco",
     "role": "SSE",
     "yoe": 8,
-    "base": 14.24,
+    "base": null,
     "total": 38
   },
   {
@@ -28540,16 +28400,6 @@
     "total": 44.5
   },
   {
-    "id": 6463826,
-    "date": "2025-02-24T19:19:46.463497+00:00",
-    "location": "Noida",
-    "company": "Microsoft",
-    "role": "SDE 2",
-    "yoe": 6.5,
-    "base": 33,
-    "total": 60
-  },
-  {
     "id": 6463788,
     "date": "2025-02-24T19:10:32.271283+00:00",
     "location": "",
@@ -28605,7 +28455,7 @@
     "location": "",
     "company": "Oracle",
     "role": "SSE",
-    "yoe": 7.1,
+    "yoe": 7.9,
     "base": 33,
     "total": 33
   },
@@ -28613,7 +28463,7 @@
     "id": 6457900,
     "date": "2025-02-23T06:20:16.679909+00:00",
     "location": "",
-    "company": "Ubs",
+    "company": "UBS",
     "role": "N/A",
     "yoe": null,
     "base": 12.5,
@@ -28675,7 +28525,7 @@
     "location": "Remote",
     "company": "Impactguru",
     "role": "SDE 2",
-    "yoe": 2.1,
+    "yoe": 2.8,
     "base": 17,
     "total": 17
   },
@@ -28693,7 +28543,7 @@
     "id": 6451848,
     "date": "2025-02-21T16:48:10.819709+00:00",
     "location": "Remote",
-    "company": "Sumologic",
+    "company": "Sumo Logic",
     "role": "SDE 2",
     "yoe": 1.6,
     "base": 28,
@@ -28717,7 +28567,7 @@
     "role": "SDE 2",
     "yoe": 2.5,
     "base": 35,
-    "total": 117
+    "total": 49.25
   },
   {
     "id": 6449684,
@@ -28873,7 +28723,7 @@
     "id": 6436843,
     "date": "2025-02-18T08:30:53.623748+00:00",
     "location": "Delhi",
-    "company": "C-Dot",
+    "company": "C-DOT",
     "role": "Data Scientist",
     "yoe": 0,
     "base": null,
@@ -28953,7 +28803,7 @@
     "id": 6428864,
     "date": "2025-02-16T08:57:29.733139+00:00",
     "location": "Noida",
-    "company": "Infoedge 99 Acres",
+    "company": "InfoEdge",
     "role": "SSE",
     "yoe": 1.8,
     "base": 17.5,
@@ -29070,16 +28920,6 @@
     "total": null
   },
   {
-    "id": 6421852,
-    "date": "2025-02-14T12:57:23.770718+00:00",
-    "location": "",
-    "company": "Samsung",
-    "role": "SSE",
-    "yoe": 2,
-    "base": 22.13,
-    "total": 31.26
-  },
-  {
     "id": 6421832,
     "date": "2025-02-14T12:53:55.351017+00:00",
     "location": "",
@@ -29107,7 +28947,7 @@
     "role": "N/A",
     "yoe": 2.5,
     "base": 24,
-    "total": 30.7
+    "total": null
   },
   {
     "id": 6420694,
@@ -29218,16 +29058,6 @@
     "yoe": 3,
     "base": 21.5,
     "total": 21.5
-  },
-  {
-    "id": 6419122,
-    "date": "2025-02-13T18:23:15.628364+00:00",
-    "location": "Bengaluru",
-    "company": "Goldman Sachs",
-    "role": "Associate",
-    "yoe": 3,
-    "base": 32,
-    "total": 35
   },
   {
     "id": 6418837,
@@ -29375,9 +29205,9 @@
     "location": "Bengaluru",
     "company": "Oracle",
     "role": "SMTS",
-    "yoe": 3.1,
-    "base": 93.8,
-    "total": 93.8
+    "yoe": 3.8,
+    "base": 38,
+    "total": 59
   },
   {
     "id": 6411020,
@@ -29453,11 +29283,11 @@
     "id": 6408466,
     "date": "2025-02-11T15:23:28.344517+00:00",
     "location": "Bengaluru",
-    "company": "Falconx",
+    "company": "FalconX",
     "role": "SSE",
     "yoe": 6.5,
-    "base": 96,
-    "total": 97.8
+    "base": 62,
+    "total": 78
   },
   {
     "id": 6408396,
@@ -29630,16 +29460,6 @@
     "total": 54.5
   },
   {
-    "id": 6399533,
-    "date": "2025-02-09T19:31:34.935549+00:00",
-    "location": "Bengaluru",
-    "company": "Walmart",
-    "role": "SSE",
-    "yoe": 7.5,
-    "base": 39,
-    "total": 56.1
-  },
-  {
     "id": 6398965,
     "date": "2025-02-09T16:50:52.263383+00:00",
     "location": "Bengaluru",
@@ -29693,21 +29513,11 @@
     "id": 6396875,
     "date": "2025-02-09T07:17:05.080850+00:00",
     "location": "Bengaluru",
-    "company": "Cgi",
+    "company": "CGI",
     "role": "SDE",
     "yoe": 0,
     "base": 6.85452,
     "total": 7.84272
-  },
-  {
-    "id": 6396681,
-    "date": "2025-02-09T06:38:21.886779+00:00",
-    "location": "",
-    "company": "Exxon Mobil",
-    "role": "SSE",
-    "yoe": 12,
-    "base": 48,
-    "total": 48.0
   },
   {
     "id": 6395675,
@@ -29718,26 +29528,6 @@
     "yoe": 3.5,
     "base": 49,
     "total": 67
-  },
-  {
-    "id": 6393590,
-    "date": "2025-02-08T12:53:56.295795+00:00",
-    "location": "Bengaluru",
-    "company": "Razorpay",
-    "role": "SDE 1",
-    "yoe": 2.5,
-    "base": 19,
-    "total": 22.75
-  },
-  {
-    "id": 6393590,
-    "date": "2025-02-08T12:53:56.295795+00:00",
-    "location": "Hyderabad",
-    "company": "Warner Bros. Discovery",
-    "role": "SDE 2",
-    "yoe": 2.5,
-    "base": 21,
-    "total": 25
   },
   {
     "id": 6393563,
@@ -29810,26 +29600,6 @@
     "total": 88
   },
   {
-    "id": 6388464,
-    "date": "2025-02-07T08:34:17.702512+00:00",
-    "location": "Bengaluru",
-    "company": "Salesforce",
-    "role": "SDE",
-    "yoe": 3.5,
-    "base": 33,
-    "total": 51
-  },
-  {
-    "id": 6388464,
-    "date": "2025-02-07T08:34:17.702512+00:00",
-    "location": "Noida",
-    "company": "Microsoft",
-    "role": "SDE 2",
-    "yoe": 3.5,
-    "base": 33,
-    "total": 59
-  },
-  {
     "id": 6388369,
     "date": "2025-02-07T08:04:10.335263+00:00",
     "location": "",
@@ -29848,16 +29618,6 @@
     "yoe": 3.5,
     "base": 33,
     "total": null
-  },
-  {
-    "id": 6386960,
-    "date": "2025-02-07T00:07:21.564117+00:00",
-    "location": "India",
-    "company": "Visa",
-    "role": "SDE",
-    "yoe": 1.5,
-    "base": 14,
-    "total": 16
   },
   {
     "id": 6385787,
@@ -29986,8 +29746,8 @@
     "company": "Deloitte",
     "role": "SDE 1",
     "yoe": 0.5,
-    "base": 45.0,
-    "total": 55.0
+    "base": 4.5,
+    "total": null
   },
   {
     "id": 6380085,
@@ -30077,27 +29837,17 @@
     "role": "SSE",
     "yoe": 3.5,
     "base": 37.0,
-    "total": 138.0
+    "total": 82.4
   },
   {
     "id": 6372382,
     "date": "2025-02-04T08:01:46.198813+00:00",
     "location": "Hyderabad",
-    "company": "Apple | Ict4",
+    "company": "Apple",
     "role": "N/A",
     "yoe": 11,
     "base": 47,
     "total": null
-  },
-  {
-    "id": 6371950,
-    "date": "2025-02-04T06:45:12.304104+00:00",
-    "location": "Remote",
-    "company": "Oracle",
-    "role": "SSE",
-    "yoe": 4,
-    "base": 30,
-    "total": 43
   },
   {
     "id": 6371057,
@@ -30153,7 +29903,7 @@
     "id": 6369079,
     "date": "2025-02-03T17:29:54.457639+00:00",
     "location": "Navi Mumbai",
-    "company": "Reliance Industries Limited (Ril)",
+    "company": "Reliance Industries",
     "role": "SDE 1",
     "yoe": 0,
     "base": 7.5,
@@ -30243,7 +29993,7 @@
     "id": 6366886,
     "date": "2025-02-03T09:41:59.534682+00:00",
     "location": "Remote",
-    "company": "Superagi",
+    "company": "SuperAGI",
     "role": "SDE 2",
     "yoe": 4.5,
     "base": 45,
@@ -30267,7 +30017,7 @@
     "role": "SDE",
     "yoe": 0.7,
     "base": 19.17,
-    "total": 32.64
+    "total": 22.92
   },
   {
     "id": 6362782,
@@ -30293,7 +30043,7 @@
     "id": 6362732,
     "date": "2025-02-02T13:37:20.893145+00:00",
     "location": "Bengaluru",
-    "company": "Cerner",
+    "company": "Oracle",
     "role": "MTS 5",
     "yoe": 8,
     "base": 50,
@@ -30493,7 +30243,7 @@
     "id": 6347625,
     "date": "2025-01-30T09:35:29.066510+00:00",
     "location": "",
-    "company": "Apollo",
+    "company": "Apollo.io",
     "role": "SSE",
     "yoe": 5.5,
     "base": 60,
@@ -30508,36 +30258,6 @@
     "yoe": 4,
     "base": 38,
     "total": 52
-  },
-  {
-    "id": 6345763,
-    "date": "2025-01-29T19:29:12.560555+00:00",
-    "location": "",
-    "company": "Tata Communication",
-    "role": "N/A",
-    "yoe": null,
-    "base": 25,
-    "total": null
-  },
-  {
-    "id": 6345763,
-    "date": "2025-01-29T19:29:12.560555+00:00",
-    "location": "",
-    "company": "Observe.AI",
-    "role": "N/A",
-    "yoe": null,
-    "base": 32,
-    "total": null
-  },
-  {
-    "id": 6345763,
-    "date": "2025-01-29T19:29:12.560555+00:00",
-    "location": "",
-    "company": "Angel One",
-    "role": "N/A",
-    "yoe": null,
-    "base": 30,
-    "total": null
   },
   {
     "id": 6343808,
@@ -30608,6 +30328,16 @@
     "yoe": 1.5,
     "base": 21,
     "total": 24
+  },
+  {
+    "id": 6340133,
+    "date": "2025-01-28T14:24:29.077452+00:00",
+    "location": "Bengaluru",
+    "company": "News Corp",
+    "role": "SDE",
+    "yoe": 2,
+    "base": 12,
+    "total": null
   },
   {
     "id": 6340096,
@@ -30697,7 +30427,7 @@
     "role": "N/A",
     "yoe": null,
     "base": 24,
-    "total": 85.4
+    "total": 40.15
   },
   {
     "id": 6334812,
@@ -30713,31 +30443,11 @@
     "id": 6334246,
     "date": "2025-01-27T06:17:31.070831+00:00",
     "location": "Bengaluru",
-    "company": "Supermoney",
+    "company": "Super.money",
     "role": "SDE 2",
     "yoe": 3.5,
     "base": 42,
     "total": 46.2
-  },
-  {
-    "id": 6332726,
-    "date": "2025-01-26T18:07:28.233728+00:00",
-    "location": "Hyderabad",
-    "company": "Qualcomm",
-    "role": "SSE",
-    "yoe": 4.5,
-    "base": 28,
-    "total": 42
-  },
-  {
-    "id": 6332662,
-    "date": "2025-01-26T17:50:49.726000+00:00",
-    "location": "Hyderabad",
-    "company": "Qualcomm",
-    "role": "SSE",
-    "yoe": 4.5,
-    "base": 28,
-    "total": 42
   },
   {
     "id": 6330323,
@@ -30983,7 +30693,7 @@
     "id": 6317616,
     "date": "2025-01-23T03:28:17.731206+00:00",
     "location": "Bengaluru",
-    "company": "Hft (Cant Disclose)",
+    "company": "HFT Firm",
     "role": "Staff Engineer",
     "yoe": 9.5,
     "base": 95,
@@ -31093,7 +30803,7 @@
     "id": 6307356,
     "date": "2025-01-20T16:21:57.599786+00:00",
     "location": "",
-    "company": "Kuku Fm",
+    "company": "Kuku FM",
     "role": "Intern",
     "yoe": 0,
     "base": null,
@@ -31113,7 +30823,7 @@
     "id": 6307104,
     "date": "2025-01-20T15:16:22.352772+00:00",
     "location": "",
-    "company": "Superk",
+    "company": "SuperK",
     "role": "N/A",
     "yoe": 1.6,
     "base": 23,
@@ -31127,7 +30837,7 @@
     "role": "SDE 1",
     "yoe": null,
     "base": 19,
-    "total": 36
+    "total": 24.75
   },
   {
     "id": 6306426,
@@ -31193,7 +30903,7 @@
     "id": 6302321,
     "date": "2025-01-19T11:08:38.844056+00:00",
     "location": "Remote",
-    "company": "G-P Globalization Partners",
+    "company": "G-P",
     "role": "SSE",
     "yoe": 7,
     "base": 60,
@@ -31213,7 +30923,7 @@
     "id": 6301214,
     "date": "2025-01-19T05:58:14.391171+00:00",
     "location": "Hyderabad",
-    "company": "Warner Bros Discovery",
+    "company": "Warner Bros. Discovery",
     "role": "SSE",
     "yoe": 5,
     "base": 30,
@@ -31256,7 +30966,7 @@
     "company": "Samsara",
     "role": "SSE",
     "yoe": 7.5,
-    "base": 98,
+    "base": 58,
     "total": 105
   },
   {
@@ -31273,7 +30983,7 @@
     "id": 6295825,
     "date": "2025-01-17T18:48:18.477070+00:00",
     "location": "Bengaluru",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE 1",
     "yoe": 3.5,
     "base": 22.5,
@@ -31395,7 +31105,7 @@
     "location": "Hyderabad",
     "company": "JPMorgan Chase",
     "role": "SDE 3",
-    "yoe": 3.1,
+    "yoe": 3.8,
     "base": 29.0,
     "total": 31.9
   },
@@ -31610,16 +31320,6 @@
     "total": null
   },
   {
-    "id": 6272192,
-    "date": "2025-01-13T05:49:01.344887+00:00",
-    "location": "Remote",
-    "company": "Avalara",
-    "role": "SDE 2",
-    "yoe": 2.2,
-    "base": 26,
-    "total": 31.3
-  },
-  {
     "id": 6272101,
     "date": "2025-01-13T05:30:21.641205+00:00",
     "location": "Remote",
@@ -31637,7 +31337,7 @@
     "role": "SDE 2",
     "yoe": 3,
     "base": 16,
-    "total": 100.0
+    "total": null
   },
   {
     "id": 6270281,
@@ -31682,8 +31382,8 @@
   {
     "id": 6266664,
     "date": "2025-01-11T20:52:26.472730+00:00",
-    "location": "New Delhi",
-    "company": "Uidai",
+    "location": "Delhi",
+    "company": "UIDAI",
     "role": "SDE 1",
     "yoe": 0,
     "base": 15,
@@ -31693,7 +31393,7 @@
     "id": 6266664,
     "date": "2025-01-11T20:52:26.472730+00:00",
     "location": "",
-    "company": "Propertyguru Group",
+    "company": "PropertyGuru",
     "role": "SDE 1",
     "yoe": 0,
     "base": 15,
@@ -31703,7 +31403,7 @@
     "id": 6266645,
     "date": "2025-01-11T20:45:29.079144+00:00",
     "location": "Gurugram",
-    "company": "Ind Money",
+    "company": "INDmoney",
     "role": "SSE",
     "yoe": 2.5,
     "base": 30,
@@ -31763,7 +31463,7 @@
     "id": 6264343,
     "date": "2025-01-11T11:20:07.734945+00:00",
     "location": "",
-    "company": "Rupicard",
+    "company": "RupiCard",
     "role": "SSE",
     "yoe": 2.5,
     "base": 25,
@@ -31838,6 +31538,16 @@
     "yoe": 6,
     "base": 39.8,
     "total": 51
+  },
+  {
+    "id": 6258185,
+    "date": "2025-01-10T04:51:53.820736+00:00",
+    "location": "Remote",
+    "company": "Twilio",
+    "role": "L2",
+    "yoe": 4,
+    "base": 25,
+    "total": 31
   },
   {
     "id": 6257300,
@@ -31933,7 +31643,7 @@
     "id": 6254785,
     "date": "2025-01-09T11:42:30.049195+00:00",
     "location": "",
-    "company": "SAP Labs",
+    "company": "SAP",
     "role": "SDE",
     "yoe": 2,
     "base": 14.5,
@@ -32123,7 +31833,7 @@
     "id": 6243086,
     "date": "2025-01-07T06:50:24.395834+00:00",
     "location": "Bengaluru",
-    "company": "Asper.Ai",
+    "company": "Asper.ai",
     "role": "Intern",
     "yoe": 0,
     "base": null,
